@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="af">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Voortrekkermonument — Interaktiewe Terreinkaart (1–87)</title>
+  <meta name="description" content="Interaktiewe tweetalige terreinkaart van al 87 historiese besienswaardighede, museums, tuine, forte en gedenktekens by die Voortrekkermonument in Pretoria.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/map.css">
+</head>
+<body class="map-app">
+  <div class="map-shell">
+    <!-- Left Directory Sidebar / Mobile Slide-Up Drawer -->
+    <aside id="mapSidebar" class="map-sidebar" aria-label="Terreingids 1 tot 87">
+      <div class="sidebar-header">
+        <div class="sidebar-top-row">
+          <div class="sidebar-brand">
+            <img src="assets/images/monument/vtm-logo.png" alt="Voortrekkermonument logo" width="50" height="50">
+            <div>
+              <h1 id="sidebarTitle">Terreinkaart 1–87</h1>
+              <span id="sidebarSubtitle">Voortrekkermonument • Pretoria</span>
+            </div>
+          </div>
+          <button type="button" id="closeDrawerBtn" class="close-drawer-btn" aria-label="Sluit lys">✕</button>
+        </div>
+
+        <div class="sidebar-controls">
+          <search>
+            <div class="map-search-box">
+              <label for="mapSearchInput" class="sr-only">Soek punt 1–87</label>
+              <input id="mapSearchInput" type="search" placeholder="Soek #nommer of naam (bv. 62, Fort, Shawu)..." autocomplete="off">
+              <button type="button" id="clearSearchBtn" class="clear-btn" aria-label="Maak soektog skoon" hidden>✕</button>
+            </div>
+          </search>
+
+          <div class="trail-select-row">
+            <label for="trailSelect" class="sr-only">Kies wandelroete</label>
+            <select id="trailSelect"></select>
+            <button type="button" id="filterVisitedBtn" class="visited-filter-btn" aria-pressed="false">Besoek (0/87)</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="categoryBar" class="category-strip" role="group" aria-label="Kategorieë"></div>
+      <div id="directoryList" class="directory-list" role="list"></div>
+
+      <div class="sidebar-footer">
+        <span id="footerCountLabel">87 punte sigbaar</span>
+        <a id="backToSiteLink" href="index.html">← Ontdek Jou Erfenis</a>
+      </div>
+    </aside>
+
+    <!-- Main Interactive Map Stage -->
+    <main class="map-stage" aria-label="Interaktiewe Kaart">
+      <div class="map-topbar">
+        <div class="mode-tabs" role="group" aria-label="Kaartweergawe">
+          <button type="button" id="modeOfficialBtn" class="mode-tab" aria-pressed="true">Amptelike Kaart</button>
+          <button type="button" id="modeVectorBtn" class="mode-tab" aria-pressed="false">Vektorkaart</button>
+          <button type="button" id="modeSignboardBtn" class="mode-tab" aria-pressed="false">Terreinbordfoto's</button>
+        </div>
+
+        <div class="top-tool-group">
+          <button type="button" id="openDrawerBtn" class="tool-btn mobile-only-btn">☰ Lys (87)</button>
+          <button type="button" id="mapLangToggle" class="tool-btn" aria-label="Wissel taal">AF | EN</button>
+          <button type="button" id="openEmbedBtn" class="tool-btn">&lt;/&gt; Insluit</button>
+          <a href="assets/images/map/terreinkaart-full.jpg" target="_blank" rel="noopener" id="downloadPosterLink" class="tool-btn">↓ Volledige Kaart</a>
+        </div>
+      </div>
+
+      <div class="zoom-stack" id="zoomStack" aria-label="Zoemkontroles">
+        <button type="button" id="zoomInBtn" class="zoom-btn" aria-label="Zoem in">+</button>
+        <button type="button" id="zoomOutBtn" class="zoom-btn" aria-label="Zoem uit">−</button>
+        <button type="button" id="resetViewBtn" class="zoom-btn" aria-label="Herstel aansig">⟲</button>
+      </div>
+
+      <div id="mapViewport" class="map-viewport">
+        <!-- Layer 1: Official Illustrated Terreinkaart SVG (viewBox matches 2200x1657) -->
+        <svg id="officialSvg" class="map-svg" viewBox="0 0 1000 753" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Amptelike geïllustreerde Voortrekkermonument terreinkaart">
+          <defs>
+            <filter id="pinShadowOfficial" x="-40%" y="-40%" width="180%" height="180%">
+              <feDropShadow dx="0" dy="1.4" stdDeviation="1.6" flood-color="#0d120c" flood-opacity="0.72"/>
+            </filter>
+          </defs>
+          <g id="officialViewportGroup">
+            <image href="assets/images/map/terreinkaart-clean.jpg" x="0" y="0" width="1000" height="753" preserveAspectRatio="none"/>
+            <g id="officialTrailLayer"></g>
+            <g id="officialPulseLayer"></g>
+            <g id="officialPinsLayer"></g>
+          </g>
+        </svg>
+
+        <!-- Layer 2: Schematic Vector Architecture SVG -->
+        <svg id="vectorSvg" class="map-svg" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Skematiese argitektoniese vektorkaart" hidden>
+          <defs>
+            <linearGradient id="veldBg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#4e7a28"/>
+              <stop offset="55%" stop-color="#5a8c2d"/>
+              <stop offset="100%" stop-color="#3f651d"/>
+            </linearGradient>
+            <filter id="pinShadowVec" x="-40%" y="-40%" width="180%" height="180%">
+              <feDropShadow dx="0" dy="1.5" stdDeviation="1.8" flood-color="#0d120c" flood-opacity="0.7"/>
+            </filter>
+          </defs>
+          <g id="vectorViewportGroup">
+            <rect x="-150" y="-150" width="1300" height="1300" fill="url(#veldBg)"/>
+            <!-- Green hillside contour terraces -->
+            <ellipse cx="502" cy="585" rx="340" ry="260" fill="#518125" opacity="0.5"/>
+            <ellipse cx="835" cy="805" rx="145" ry="118" fill="#467220" opacity="0.55"/>
+
+            <!-- Paved Parking Aprons -->
+            <ellipse cx="602" cy="148" rx="64" ry="38" transform="rotate(-18 602 148)" fill="#e4c68e" stroke="#a68148" stroke-width="2"/>
+            <path d="M685 255 Q745 225 782 225 L775 278 Q735 288 706 314 Z" fill="#779a44" stroke="#4f6b29" stroke-width="2"/>
+            <path d="M258 360 L435 322 L538 356 L552 420 L460 445 L395 470 L398 530 L312 550 L268 465 Z" fill="#ebd09e" stroke="#b58d52" stroke-width="2.5"/>
+            <rect x="782" y="502" width="142" height="82" rx="14" fill="#eed6a7" stroke="#b58d52" stroke-width="2.5"/>
+            <circle cx="378" cy="755" r="28" fill="#e7c68d" stroke="#b58d52" stroke-width="2"/>
+            <ellipse cx="792" cy="908" rx="58" ry="34" fill="#e7c68d" stroke="#b58d52" stroke-width="2"/>
+
+            <!-- Water Stream in Trek-Route Garden -->
+            <path d="M482 446 C512 435, 535 468, 565 452 C595 436, 578 492, 608 498 C628 502, 616 540, 625 568" fill="none" stroke="#6cc2df" stroke-width="8" stroke-linecap="round"/>
+
+            <!-- Road Network -->
+            <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M225 918 L245 868 C275 858, 340 878, 420 882 C540 885, 650 800, 722 738 C760 704, 750 645, 795 628 C845 610, 922 612, 928 565 C936 502, 952 405, 945 332 C938 265, 868 242, 818 232 C780 224, 775 135, 725 120 C675 106, 650 135, 640 165" stroke="#967442" stroke-width="15"/>
+              <path d="M722 738 C680 785, 635 840, 658 858 C685 878, 725 815, 760 778 C795 740, 845 680, 895 705 C945 730, 948 825, 905 868 C870 902, 835 888, 808 885" stroke="#967442" stroke-width="13"/>
+              <path d="M245 868 C175 855, 140 818, 155 772 C170 728, 222 722, 228 675 C235 630, 285 635, 295 575 C304 515, 285 450, 275 420" stroke="#967442" stroke-width="12"/>
+              <path d="M552 412 C625 398, 718 422, 748 498 C762 535, 745 588, 782 585 L924 582" stroke="#967442" stroke-width="12"/>
+
+              <path d="M225 918 L245 868 C275 858, 340 878, 420 882 C540 885, 650 800, 722 738 C760 704, 750 645, 795 628 C845 610, 922 612, 928 565 C936 502, 952 405, 945 332 C938 265, 868 242, 818 232 C780 224, 775 135, 725 120 C675 106, 650 135, 640 165" stroke="#f3dfb9" stroke-width="10"/>
+              <path d="M722 738 C680 785, 635 840, 658 858 C685 878, 725 815, 760 778 C795 740, 845 680, 895 705 C945 730, 948 825, 905 868 C870 902, 835 888, 808 885" stroke="#f3dfb9" stroke-width="9"/>
+              <path d="M245 868 C175 855, 140 818, 155 772 C170 728, 222 722, 228 675 C235 630, 285 635, 295 575 C304 515, 285 450, 275 420" stroke="#f3dfb9" stroke-width="8"/>
+              <path d="M552 412 C625 398, 718 422, 748 498 C762 535, 745 588, 782 585 L924 582" stroke="#f3dfb9" stroke-width="8"/>
+            </g>
+
+            <!-- Central 64-Wagon Laager & Monument Prism -->
+            <ellipse cx="492" cy="585" rx="142" ry="104" fill="#639a34" stroke="#d7c29e" stroke-width="4"/>
+            <ellipse cx="492" cy="585" rx="136" ry="98" fill="none" stroke="#8f5d38" stroke-width="11"/>
+            <ellipse cx="492" cy="585" rx="136" ry="98" fill="none" stroke="#f5eee0" stroke-width="6.5" stroke-dasharray="13 5"/>
+            <ellipse cx="502" cy="574" rx="86" ry="60" fill="#d9be96" stroke="#a68658" stroke-width="2.5"/>
+            <polygon points="396,464 462,442 482,488 418,508" fill="#ab895c" stroke="#7d5f39" stroke-width="2"/>
+            <polygon points="464,564 504,586 504,504 464,488" fill="#d6b482" stroke="#8e6f44" stroke-width="2"/>
+            <polygon points="504,586 544,564 544,488 504,504" fill="#ebd0a7" stroke="#8e6f44" stroke-width="2"/>
+            <polygon points="460,488 504,506 548,488 504,472" fill="#f3dfc0" stroke="#8e6f44" stroke-width="2"/>
+
+            <!-- Key Zone Buildings -->
+            <rect x="160" y="558" width="90" height="60" rx="6" fill="#d7b67b" stroke="#7a5b32" stroke-width="2"/>
+            <rect x="370" y="750" width="76" height="44" rx="5" fill="#9a7248" stroke="#5c4226" stroke-width="2"/>
+            <polygon points="815,785 880,735 918,770 895,845 832,835" fill="#c79e65" stroke="#6f5129" stroke-width="2.5"/>
+            <rect x="646" y="168" width="84" height="54" rx="6" fill="#928879" stroke="#534d43" stroke-width="2"/>
+            <rect x="742" y="346" width="60" height="40" rx="4" fill="#bc5b48" stroke="#6e2e22" stroke-width="2"/>
+
+            <!-- Zone Watermarks -->
+            <g fill="#f6f1e7" opacity="0.45" font-family="Cinzel, Georgia, serif" font-weight="700" font-size="11" text-anchor="middle">
+              <text x="504" y="698">WALAER &amp; MONUMENT (59–63)</text>
+              <text x="872" y="882">FORT SCHANSKOP (37–45)</text>
+              <text x="210" y="535">ERFENISSENTRUM &amp; SAW (67–86)</text>
+              <text x="355" y="348">MARKPLEIN &amp; KRUGER (46–58)</text>
+              <text x="830" y="328">PIONIERSWERF (1–22)</text>
+            </g>
+
+            <g id="vectorTrailLayer"></g>
+            <g id="vectorPulseLayer"></g>
+            <g id="vectorPinsLayer"></g>
+          </g>
+        </svg>
+      </div>
+
+      <!-- Layer 3: User's 4 On-Site Signboard Photographs -->
+      <div id="signboardView" class="signboard-view" hidden>
+        <div class="signboard-grid" id="signboardGrid"></div>
+      </div>
+
+      <!-- Selected Landmark Floating Detail Card -->
+      <article id="detailCard" class="detail-card" aria-live="polite" hidden>
+        <div class="detail-card-hero">
+          <img id="detailImg" src="assets/images/monument/hero-monument.jpg" alt="Voortrekkermonument" width="1280" height="800">
+          <button type="button" id="closeDetailBtn" class="detail-close" aria-label="Sluit besonderhede">✕</button>
+        </div>
+        <div class="detail-card-body">
+          <div class="meta-badges">
+            <span id="detailBadgeId" class="meta-badge meta-badge--accent">#62</span>
+            <span id="detailBadgeCat" class="meta-badge">Monumentkern</span>
+            <span id="detailBadgeEra" class="meta-badge">1937–1949</span>
+          </div>
+          <h2 id="detailTitle">Voortrekkermonument</h2>
+          <p id="detailDesc"></p>
+          <ul id="detailHighlights" class="detail-card-highlights"></ul>
+          <div class="detail-card-actions">
+            <div style="display:flex;gap:0.4rem;">
+              <button type="button" id="prevPinBtn" class="btn btn-outline-light btn-sm">← Vorige</button>
+              <button type="button" id="nextPinBtn" class="btn btn-outline-light btn-sm">Volgende →</button>
+            </div>
+            <button type="button" id="toggleVisitedBtn" class="btn btn-amber btn-sm">✓ Besoek</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Active Walking Trail Info Card -->
+      <aside id="trailBanner" class="trail-banner" hidden></aside>
+    </main>
+  </div>
+
+  <!-- Native High-Resolution Lightbox Modal -->
+  <dialog id="mapLightboxDialog" class="map-dialog" closedby="any" aria-labelledby="lightboxTitle">
+    <div class="map-dialog-head">
+      <h1 id="lightboxTitle">Foto-aansig</h1>
+      <form method="dialog">
+        <button type="submit" class="dialog-close-btn">Sluit ✕</button>
+      </form>
+    </div>
+    <div class="map-dialog-body">
+      <img id="lightboxImg" src="assets/images/monument/hero-monument.jpg" alt="Monument detail" width="1280" height="853">
+      <p id="lightboxCaption" style="margin:0.75rem 0 0;color:var(--ink-on-dark-muted);font-size:0.88rem;"></p>
+    </div>
+  </dialog>
+
+  <!-- Native GitHub Embed Code Modal -->
+  <dialog id="embedDialog" class="map-dialog" closedby="any" aria-labelledby="embedDialogTitle">
+    <div class="map-dialog-head">
+      <h1 id="embedDialogTitle">Sluit Interaktiewe Kaart op Jou Webwerf in</h1>
+      <form method="dialog">
+        <button type="submit" class="dialog-close-btn">Sluit ✕</button>
+      </form>
+    </div>
+    <div class="map-dialog-body">
+      <p id="embedIntro" style="margin-top:0;color:var(--travertine-200);font-size:0.9rem;">
+        Plak hierdie responsiewe <code>&lt;iframe&gt;</code>-kode op <strong>vtm.org.za</strong> of enige WordPress-bladsy om die GitHub Pages-gehoste terreinkaart (1–87) in te sluit:
+      </p>
+      <pre id="embedCodeBlock" class="embed-pre" tabindex="0"><code>&lt;iframe
+  src="https://nageljakes.github.io/vtm/map.html?lang=af"
+  title="Voortrekkermonument Interaktiewe Terreinkaart (1–87)"
+  width="100%"
+  height="720"
+  style="border:0;border-radius:12px;"
+  loading="lazy"
+  allowfullscreen&gt;&lt;/iframe&gt;</code></pre>
+      <div style="display:flex;justify-content:flex-end;gap:0.6rem;margin-top:0.9rem;">
+        <button type="button" id="copyEmbedBtn" class="btn btn-amber btn-sm">Kopieer HTML-kode</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script type="module" src="js/map-engine.js"></script>
+</body>
+</html>

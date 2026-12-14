@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="af">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ontdek Jou Erfenis — Voortrekkermonument (Amptelike Erfenisgids & Interaktiewe Kaart)</title>
+  <meta name="description" content="Ontdek elke argitektoniese en geskiedkundige element van die Voortrekkermonument: die 12 bousimbole, Heldesaal se 27 marmerfriespanele, 16 Desember 12:00 sonstraal-simulator, W.H. Coetzer-tapisserieë, Vrijheidsreis-museum en die interaktiewe terreinkaart (1–87).">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#hoofinhoud" class="sr-only">Gaan direk na inhoud</a>
+
+  <!-- Persistent Monument Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#bo" class="brand-link">
+        <img src="assets/images/monument/vtm-logo.png" alt="Voortrekkermonument embleem" width="50" height="50">
+        <span class="brand-title">
+          <strong>Voortrekkermonument</strong>
+          <span data-i18n="brandSub">Ontdek Jou Erfenis</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Hoofnavigasie">
+        <a href="#argitektuur" data-i18n="navArch">Argitektuur</a>
+        <a href="#heldesaal" data-i18n="navHeldesaal">Heldesaal (27)</a>
+        <a href="#senotaafsaal" data-i18n="navSenotaaf">Senotaaf &amp; Sonstraal</a>
+        <a href="#vrijheidsreis" data-i18n="navVrijheidsreis">Vrijheidsreis</a>
+        <a href="#terreinkaart" data-i18n="navMap">Terreinkaart (1–87)</a>
+        <a href="#terrein" data-i18n="navTerrain">Trekroetetuin</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Taalkeuse">
+          <button type="button" id="siteLangAf" class="lang-btn" aria-pressed="true">AF</button>
+          <button type="button" id="siteLangEn" class="lang-btn" aria-pressed="false">EN</button>
+        </div>
+        <a href="https://q2b.co.za/OnlineActivities/Index/1649?singleActivity=28397" target="_blank" rel="noopener" class="btn btn-primary btn-sm header-buy-btn" data-i18n="buyTicketShort">Koop Kaartjie</a>
+        <button type="button" id="mobileNavToggle" class="mobile-menu-btn" aria-expanded="false" aria-controls="mobileNavPanel">☰</button>
+      </div>
+    </div>
+
+    <div id="mobileNavPanel" class="mobile-nav-panel" hidden>
+      <ul>
+        <li><a href="#argitektuur" data-i18n="navArch">Argitektuur &amp; Simboliek (12)</a></li>
+        <li><a href="#heldesaal" data-i18n="navHeldesaal">Heldesaal &amp; Fries (27)</a></li>
+        <li><a href="#senotaafsaal" data-i18n="navSenotaaf">Senotaaf &amp; Sonstraal</a></li>
+        <li><a href="#vrijheidsreis" data-i18n="navVrijheidsreis">Vrijheidsreis &amp; Tydlyn</a></li>
+        <li><a href="#terreinkaart" data-i18n="navMap">Interaktiewe Terreinkaart (1–87)</a></li>
+        <li><a href="#terrein" data-i18n="navTerrain">Trekroetetuin &amp; Terrein</a></li>
+        <li><a href="map.html" data-i18n="openMapFull">Open Volskerm-kaart →</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="hoofinhoud">
+    <!-- SECTION 1: HERO -->
+    <section id="bo" class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <p class="hero-eyebrow" data-i18n="heroEyebrow">Kultuurtuiste van die Afrikaner • Pretoria • Gestig 1949</p>
+            <h1 data-i18n="heroTitle">Ontdek Jou Erfenis</h1>
+            <p class="hero-lead" data-i18n="heroLead">
+              In 1835 het duisende mense die destydse Kaapkolonie met al hul besittings verlaat op soek na vryheid om ’n eie toekoms te skep—’n toekoms waarin hulle vry kon wees om te lewe volgens hul siening van hul lewe en toekoms.
+            </p>
+            <p class="hero-copy" data-i18n="heroCopy1">
+              Die Voortrekkermonument is die simboliese inkleding en uitleg van hul reis wat geweef is met idealisme, moed, deursettingsvermoë, vindingrykheid en hoop … vir vryheid. Derduisende plaaslike en internasionale toeriste besoek jaarliks Monumentkoppie om hierdie verhaal—van die Groot Trek tot die Anglo-Boereoorlog en vandag—interaktief te verken.
+            </p>
+            <p class="hero-copy" data-i18n="heroCopy2">
+              Verken hier elke argitektoniese detail, al 27 marmerfriespanele, die astronomiese 16 Desember-sonstraal, W.H. Coetzer se tapisserieë, én al 87 punte op ons GitHub-gehoste interaktiewe terreinkaart.
+            </p>
+            <div class="hero-actions">
+              <a href="#argitektuur" class="btn btn-amber" data-i18n="heroExploreBtn">Verken Monument-elemente ↓</a>
+              <a href="map.html" class="btn btn-outline-light" data-i18n="heroMapBtn">Open Interaktiewe Kaart (1–87)</a>
+              <a href="https://q2b.co.za/OnlineActivities/Index/1649?singleActivity=28397" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="buyTicketFull">Koop vandag jou kaartjie</a>
+            </div>
+          </div>
+
+          <figure class="hero-figure">
+            <img
+              src="assets/images/monument/hero-monument.jpg"
+              alt="Die Voortrekkermonument op Monumentkoppie suid van Pretoria omring deur die granietwalaer"
+              width="1600"
+              height="1066"
+              fetchpriority="high"
+            >
+            <figcaption>
+              <span data-i18n="heroCaption">Gerard Moerdijk se 62 m granietaltaar • Nasionale Erfenisterrein (2011)</span>
+              <span>25°46′35″S 28°10′33″E</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="stat-strip" aria-label="Kernfeite">
+          <div class="stat-item">
+            <span class="stat-value">62 m</span>
+            <span class="stat-label" data-i18n="statHeight">Monumenthoogte (40×40 m basis)</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">27 • 92 m</span>
+            <span class="stat-label" data-i18n="statFrieze">Marmerfriespanele (Langste ter wêreld)</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">64</span>
+            <span class="stat-label" data-i18n="statWagons">Graniet-ossewaens in die Walaer</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">16 Des 12:00</span>
+            <span class="stat-label" data-i18n="statSun">Astronomiese Sonstraal op Senotaaf</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">87 • 341 ha</span>
+            <span class="stat-label" data-i18n="statTerrain">Terreinbakens &amp; Natuurreservaat</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="chevron-divider chevron-divider--dark" aria-hidden="true"></div>
+
+    <!-- SECTION 2: INTERACTIVE ARCHITECTURAL CUTAWAY & 12 ELEMENTS -->
+    <section id="argitektuur" class="section section--parchment">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-kicker" data-i18n="archKicker">Argitektuur &amp; Simboliek • Gerard Moerdijk &amp; Anton van Wouw</p>
+          <h2 data-i18n="archTitle">Elke Element van die Voortrekkermonument</h2>
+          <p data-i18n="archSubtitle">
+            Klik op enige van die 12 gemerkte punte op die deursnit-diagram hieronder—van die Assegaaihek en 64-wa Walaer tot die Buffelkop, Belgiese geelglas, Dubbelkoepel en die onderste Vrijheidsreis-museum—om sy presiese geskiedenis, afmetings en simboliek te ontdek.
+          </p>
+        </header>
+
+        <div class="cutaway-layout">
+          <div class="cutaway-stage">
+            <!-- Architectural Cutaway & Isometric Elevation SVG -->
+            <svg id="cutawaySvg" class="cutaway-svg" viewBox="0 0 760 500" role="img" aria-label="Interaktiewe argitektoniese deursnit van die Voortrekkermonument met 12 klikbare elemente">
+              <!-- Sky & Pretoria Hilltop -->
+              <text x="20" y="28" fill="#e2ae48" font-family="Cinzel, Georgia, serif" font-size="13" font-weight="700" letter-spacing="2" data-i18n="svgCutawayHeading">VOORTREKKERMONUMENT — DEURSNIT &amp; ELEMENTE (1–12)</text>
+              <line x1="20" y1="40" x2="360" y2="40" stroke="rgba(226,174,72,0.35)" stroke-width="1"/>
+
+              <!-- Sunray Beam Hint at Noon -->
+              <polygon points="410,64 422,64 402,294 370,294" fill="rgba(226,174,72,0.16)"/>
+              <line x1="416" y1="54" x2="386" y2="294" stroke="#e2ae48" stroke-width="1.6" stroke-dasharray="4 4"/>
+
+              <!-- Monument Hill & 64-Wagon Perimeter Wall -->
+              <ellipse cx="386" cy="410" rx="310" ry="62" fill="#3a4c2d" stroke="#8b7048" stroke-width="2"/>
+              <path d="M90 398 Q386 462 682 398" fill="none" stroke="#c8b08a" stroke-width="12" stroke-dasharray="16 6"/>
+              <path d="M90 398 Q386 462 682 398" fill="none" stroke="#8f5d38" stroke-width="3"/>
+
+              <!-- Main Granite Podium & Staircase -->
+              <polygon points="180,418 250,368 525,368 595,418" fill="#baa178" stroke="#705a39" stroke-width="2"/>
+              <rect x="236" y="346" width="300" height="24" fill="#ceb489" stroke="#705a39" stroke-width="2"/>
+              <!-- Entrance Stairs -->
+              <polygon points="186,438 242,418 242,372 186,396" fill="#9a825c" stroke="#5b482e" stroke-width="1.5"/>
+
+              <!-- Lower Vrijheidsreis Level (Basement Cutaway) -->
+              <rect x="256" y="324" width="260" height="32" fill="#2d342a" stroke="#c8922a" stroke-width="1.8"/>
+              <text x="372" y="343" fill="#d9ccb4" font-size="8.6" font-weight="600" text-anchor="middle" data-i18n="svgVrijheidsreis">VRIJHEIDSREIS-MUSEUM &amp; MOERDIJK-SAAL</text>
+
+              <!-- Cenotaph Hall Chamber (Middle Level) -->
+              <rect x="256" y="266" width="260" height="58" fill="#1e231c" stroke="#9d835b" stroke-width="2"/>
+              <polygon points="366,314 406,314 402,292 370,292" fill="#8f3426" stroke="#e2ae48" stroke-width="1.4"/>
+              <text x="386" y="280" fill="#e2ae48" font-size="10" font-weight="700" text-anchor="middle" data-i18n="svgSenotaaf">SENOTAAFSAAL</text>
+
+              <!-- Hall of Heroes Chamber & 27 Frieze Band -->
+              <rect x="256" y="132" width="260" height="134" fill="#292e25" stroke="#bfa781" stroke-width="2.5"/>
+              <!-- Belgian Amber Arched Window Cutaway -->
+              <path d="M352 248 V174 A34 34 0 0 1 420 174 V248 Z" fill="rgba(226,174,72,0.22)" stroke="#e2ae48" stroke-width="1.6"/>
+              <!-- Continuous Frieze Band -->
+              <rect x="260" y="232" width="252" height="18" fill="#ebe2d2" stroke="#8c7552" stroke-width="1.2"/>
+              <text x="386" y="244" fill="#2b2419" font-size="9.5" font-weight="700" text-anchor="middle" data-i18n="svgFriezeBand">27 MARMERFRIESPANELE (92 M)</text>
+
+              <!-- Outer Left & Right Corner Piers + Wing Walls -->
+              <rect x="218" y="120" width="38" height="236" fill="#d8c096" stroke="#7d6542" stroke-width="2"/>
+              <rect x="516" y="120" width="38" height="236" fill="#d8c096" stroke="#7d6542" stroke-width="2"/>
+
+              <!-- Upper Double Dome & Solar Aperture -->
+              <path d="M256 132 A130 62 0 0 1 516 132" fill="none" stroke="#e2ae48" stroke-width="2.5"/>
+              <path d="M236 120 L256 82 L516 82 L536 120 Z" fill="#ceb489" stroke="#7d6542" stroke-width="2"/>
+              <!-- Water Chevron Zigzag Cornice -->
+              <polyline points="238,118 258,108 278,118 298,108 318,118 338,108 358,118 378,108 398,118 418,108 438,118 458,108 478,118 498,108 518,118 534,109" fill="none" stroke="#8f3426" stroke-width="2.2"/>
+              <!-- Solar Oculus Opening -->
+              <rect x="404" y="79" width="22" height="7" fill="#e2ae48"/>
+
+              <!-- 4 Corner Statue Silhouettes -->
+              <rect x="220" y="302" width="26" height="46" rx="4" fill="#9a8058" stroke="#5b482e" stroke-width="1.5"/>
+              <rect x="526" y="302" width="26" height="46" rx="4" fill="#9a8058" stroke="#5b482e" stroke-width="1.5"/>
+
+              <!-- Anton van Wouw Woman & Children Bronze Pedestal -->
+              <rect x="342" y="362" width="30" height="28" rx="4" fill="#3a523e" stroke="#e2ae48" stroke-width="1.5"/>
+              <circle cx="357" cy="356" r="6" fill="#3a523e" stroke="#e2ae48" stroke-width="1.2"/>
+
+              <!-- Chiselled Black Wildebeest Walls -->
+              <rect x="266" y="366" width="44" height="16" rx="3" fill="#70685a" stroke="#d9ccb4" stroke-width="1.2"/>
+
+              <!-- 12 Clickable Hotspot Groups populated by JS -->
+              <g id="cutawayHotspots"></g>
+            </svg>
+
+            <div id="cutawayPills" class="cutaway-pills" role="group" aria-label="Kies bou-element"></div>
+          </div>
+
+          <article id="archDetailCard" class="detail-panel" aria-live="polite">
+            <div class="detail-panel-media">
+              <img id="archDetailImg" src="assets/images/monument/assegai-gate-staircase.jpg" alt="Argitektoniese element" width="1000" height="663">
+              <button type="button" id="archZoomBtn" class="zoom-trigger" data-i18n="zoomPhoto">⤢ Vergroot Foto</button>
+            </div>
+            <div class="detail-panel-body">
+              <div class="meta-badges">
+                <span id="archZoneBadge" class="meta-badge meta-badge--accent"></span>
+                <span id="archDimBadge" class="meta-badge"></span>
+              </div>
+              <h3 id="archTitle"></h3>
+              <p id="archCreator" style="font-size:0.85rem;font-weight:600;color:var(--terracotta-600);margin:0 0 0.6rem;"></p>
+              <p id="archSummary" style="margin:0 0 0.8rem;color:var(--ink-secondary);"></p>
+              <ul id="archFacts" class="detail-facts"></ul>
+              <div class="detail-actions">
+                <button type="button" id="archLocateBtn" class="btn btn-outline-dark btn-sm" data-i18n="locateOnMap">Wys op Terreinkaart →</button>
+                <div style="display:flex;gap:0.45rem;">
+                  <button type="button" id="archPrevBtn" class="btn btn-outline-dark btn-sm" data-i18n="prevBtn">← Vorige</button>
+                  <button type="button" id="archNextBtn" class="btn btn-amber btn-sm" data-i18n="nextBtn">Volgende →</button>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="chevron-divider" aria-hidden="true"></div>
+
+    <!-- SECTION 3: HELDEDAAL & COMPLETE 27 MARBLE FRIEZE PANELS -->
+    <section id="heldesaal" class="section section--dark">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-kicker" data-i18n="heldeKicker">Binne die Monument • Hoofvlak</p>
+          <h2 data-i18n="heldeTitle">Die Heldesaal &amp; 27 Marmerfriespanele</h2>
+          <p data-i18n="heldeSubtitle">
+            Die Heldesaal is die eerste vertrek wat besoekers betree wanneer hulle deur die Monument se voordeur stap. Teen die vier wande loop die verhaal van die Groot Trek (1835–1852) kloksgewys oor 27 Italiaanse Querceta-marmerpanele (92 meter lank)—die langste aaneenlopende historiese marmerfries ter wêreld—oor ’n marmervloer met wyer wordende konsentriese ringe onder twee koepels.
+          </p>
+        </header>
+
+        <div class="frieze-controls">
+          <div id="friezeWallTabs" class="wall-tabs" role="group" aria-label="Filter volgens muur"></div>
+          <search>
+            <div class="frieze-search">
+              <label for="friezeSearchInput" class="sr-only">Soek friespaneel</label>
+              <input id="friezeSearchInput" type="search" placeholder="Soek paneel (bv. Bloedrivier, Retief, 13)...">
+            </div>
+          </search>
+        </div>
+
+        <div class="frieze-grid">
+          <div id="friezeList" class="frieze-list" role="listbox" aria-label="27 Marmerfriespanele"></div>
+
+          <article id="friezeSpotlight" class="frieze-spotlight" aria-live="polite">
+            <div class="frieze-spotlight-img">
+              <img id="friezeImg" src="assets/images/frieze/frieze-uittog-1-2.jpg" alt="Marmerfriespaneel" width="1280" height="703" loading="lazy">
+              <button type="button" id="friezeZoomBtn" class="zoom-trigger" data-i18n="zoomPhoto">⤢ Vergroot Foto</button>
+            </div>
+            <div class="frieze-spotlight-body">
+              <div class="meta-badges">
+                <span id="friezeNumBadge" class="meta-badge meta-badge--accent">Paneel #1 / 27</span>
+                <span id="friezeWallBadge" class="meta-badge">Oosmuur</span>
+                <span id="friezeDateBadge" class="meta-badge">1835–1837</span>
+              </div>
+              <h3 id="friezeTitle"></h3>
+              <p id="friezeDesc"></p>
+              <div class="frieze-sculpture-note" data-i18n="friezeCraftNote">
+                Beeldhouers (Harmony Hall, Pretoria 1942–1946): Peter Kirchhoff, Hennie Potgieter, Laurika Postma &amp; Frikkie Kruger. Uitgekap in Querceta-marmer deur 50 meesters by Romanelli Studio, Florence (1947–1950).
+              </div>
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:0.75rem;flex-wrap:wrap;">
+                <span id="friezeCounter" style="font-size:0.84rem;color:var(--ink-on-dark-muted);">1 / 27</span>
+                <div style="display:flex;gap:0.5rem;">
+                  <button type="button" id="friezePrevBtn" class="btn btn-outline-light btn-sm" data-i18n="prevBtn">← Vorige</button>
+                  <button type="button" id="friezeNextBtn" class="btn btn-amber btn-sm" data-i18n="nextBtn">Volgende →</button>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="chevron-divider chevron-divider--dark" aria-hidden="true"></div>
+
+    <!-- SECTION 4: SENOTAAFSAAL, 16 DEC SUNBEAM SIMULATOR & TREASURES -->
+    <section id="senotaafsaal" class="section section--parchment">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-kicker" data-i18n="senKicker">Sentrale Fokuspunt • Onder die Heldesaal</p>
+          <h2 data-i18n="senTitle">Die Senotaafsaal, Sonstraal &amp; Erfeniskatte</h2>
+          <p data-i18n="senSubtitle">
+            Soos wat jy by die trappe aan weerskante van die Heldesaal afgaan, staan jy in die Senotaafsaal rondom die rooi graniet-senotaaf—omring deur die 1938 Ewige Vlam, W.H. Coetzer se 15 tapisserieë en “Trek oor die Drakensberg”, die Gelofte-loodglaspaneel, Grietjie die kanon, die Johanna van der Merwe- en Laas-ossewaens, en die FAK-VTM Kunsgalery.
+          </p>
+        </header>
+
+        <!-- Interactive 16 December Noon Astronomical Sunbeam Simulator -->
+        <div class="sunbeam-card">
+          <div class="sunbeam-visual">
+            <svg id="sunbeamSvg" class="sunbeam-svg" viewBox="0 0 540 360" role="img" aria-label="Interaktiewe 16 Desember 12:00 sonstraal-simulator">
+              <defs>
+                <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#fff4cc" stop-opacity="1"/>
+                  <stop offset="55%" stop-color="#e2ae48" stop-opacity="0.72"/>
+                  <stop offset="100%" stop-color="#e2ae48" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+              <!-- Outer Sky Arc -->
+              <path d="M50 55 Q270 10 490 55" fill="none" stroke="rgba(226,174,72,0.3)" stroke-width="2" stroke-dasharray="5 5"/>
+              <!-- Moving Sun Icon -->
+              <circle id="simSunHalo" cx="270" cy="30" r="22" fill="url(#sunGlow)"/>
+              <circle id="simSunOrb" cx="270" cy="30" r="9" fill="#fff7d6"/>
+
+              <!-- Upper Sky Dome & Aperture -->
+              <path d="M70 100 A200 56 0 0 1 470 100" fill="none" stroke="#b9a079" stroke-width="8"/>
+              <rect x="256" y="42" width="28" height="10" fill="#141913" stroke="#e2ae48" stroke-width="1.5"/>
+              <text x="270" y="34" fill="#c9c0ae" font-size="9.5" text-anchor="middle" dy="26" data-i18n="svgSunAperture">SONOPENING (BOONSTE KOEPEL)</text>
+
+              <!-- Hall of Heroes Floor Oculus -->
+              <rect x="60" y="182" width="160" height="12" fill="#9c835e"/>
+              <rect x="320" y="182" width="160" height="12" fill="#9c835e"/>
+              <text x="140" y="174" fill="#c9c0ae" font-size="9" text-anchor="middle" data-i18n="svgHeldesaalFloor">HELDESAAL VLOER</text>
+              <text x="270" y="191" fill="#e2ae48" font-size="9" font-weight="700" text-anchor="middle">OCULUS</text>
+
+              <!-- Dynamic Solar Ray Polygon updated by JS -->
+              <polygon id="simBeamPoly" points="264,52 276,52 300,282 240,282" fill="rgba(226,174,72,0.34)"/>
+              <line id="simBeamCore" x1="270" y1="52" x2="270" y2="282" stroke="#fff4cc" stroke-width="2.4" stroke-opacity="0.85"/>
+
+              <!-- Cenotaph Hall Floor & 32 Rays Base -->
+              <rect x="40" y="316" width="460" height="14" fill="#2e382b"/>
+              <!-- Red Granite Cenotaph -->
+              <polygon points="210,316 330,316 318,280 222,280" fill="#8f3426" stroke="#d9ccb4" stroke-width="2"/>
+              <!-- Illuminated Spot on Cenotaph -->
+              <ellipse id="simCenotaphSpot" cx="270" cy="284" rx="44" ry="8" fill="#ffe999" opacity="0.95"/>
+              <text id="simInscription" x="270" y="303" fill="#fff4cc" font-family="Cinzel, Georgia, serif" font-size="9.5" font-weight="700" text-anchor="middle" letter-spacing="1">ONS VIR JOU, SUID-AFRIKA</text>
+            </svg>
+          </div>
+
+          <div class="sunbeam-controls">
+            <h3 data-i18n="simTitle">16 Desember 12:00 Sonstraal-simulator</h3>
+            <p data-i18n="simDesc" style="margin:0;color:var(--ink-on-dark-muted);font-size:var(--text-sm);">
+              Elke jaar op 16 Desember om 12:00 (Geloftedag) skyn ’n enkele sonstraal deur die boonste koepel en vloer-oculus—die 33ste straal by die 32 vloerstrale—om die woorde <strong>“Ons vir jou, Suid-Afrika”</strong> op die rooi graniet-senotaaf te verlig. Skuif die tydskaal hieronder om die belyning te sien.
+            </p>
+
+            <div class="sunbeam-readout">
+              <div>
+                <span class="sunbeam-time" id="simTimeDisplay">16 Des • 12:00</span>
+                <div id="simAngleDisplay" style="font-size:0.78rem;color:var(--ink-on-dark-muted);">Sonhoek: 0.0° loodreg (Aten-belyning)</div>
+              </div>
+              <span id="simStatusBadge" class="sunbeam-status is-aligned">★ Presiese Belyning</span>
+            </div>
+
+            <label for="sunbeamRange" class="sr-only">Tyd op 16 Desember (11:30 tot 12:30)</label>
+            <input id="sunbeamRange" class="sunbeam-slider" type="range" min="-30" max="30" value="0" step="1">
+
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:0.75rem;flex-wrap:wrap;">
+              <button type="button" id="snapNoonBtn" class="btn btn-amber btn-sm" data-i18n="snapNoon">Spring na 16 Des 12:00</button>
+              <button type="button" id="openSunbeamPhotoBtn" class="btn btn-outline-light btn-sm" data-i18n="viewRealBeam">Sien Egte Sonstraalfoto</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cenotaph Hall Artefacts, Coetzer Tapestries & FAK Gallery -->
+        <div id="treasuresGrid" class="treasures-grid"></div>
+
+        <div style="margin-top:2rem;padding:1.25rem 1.5rem;background:var(--travertine-200);border-left:4px solid var(--amber-500);border-radius:var(--radius-sm);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem;">
+          <div>
+            <strong style="font-family:var(--font-display);font-size:1.05rem;display:block;" data-i18n="fakGalleryTitle">FAK-VTM Kunsgalery in die Senotaafsaal</strong>
+            <span style="font-size:var(--text-sm);color:var(--ink-secondary);">
+              <span data-i18n="fakGalleryText">Skilderye en beeldhouwerke van wêreldbekende kunstenaars word in die Senotaafsaal uitgestal en te koop aangebied. Kontak Marize Möller by</span>
+              <a href="mailto:marizemoller@kultuurtuiste.org.za">marizemoller@kultuurtuiste.org.za</a>.
+            </span>
+          </div>
+          <button type="button" id="openFakModalBtn" class="btn btn-outline-dark btn-sm" data-i18n="viewGalleryPhoto">Bekyk Kunsgalery</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="chevron-divider" aria-hidden="true"></div>
+
+    <!-- SECTION 5: VRIJHEIDSREIS, MOERDIJK HALL, VTM GUIDE & TIMELINE -->
+    <section id="vrijheidsreis" class="section section--warm">
+      <div class="container">
+        <div class="split-feature">
+          <div>
+            <p class="section-kicker" data-i18n="vrijKicker">Onderste Vlak van die Monument • #63</p>
+            <h2 style="font-family:var(--font-display);font-size:var(--text-2xl);margin:0 0 0.9rem;" data-i18n="vrijTitle">Vrijheidsreis-museumuitstalling &amp; Moerdijk-saal</h2>
+            <p data-i18n="vrijP1" style="margin:0 0 0.85rem;color:var(--ink-secondary);">
+              Vanuit die Senotaafsaal beweeg besoekers na die onderste vloer van die Monument waar die Vrijheidsreis-museumuitstalling jonk en oud op ’n interaktiewe speel-en-leer-reis neem—vanaf die Groot Trek regdeur tot by die republiekwording van Suid-Afrika en die bou van die Voortrekkermonument.
+            </p>
+            <p data-i18n="vrijP2" style="margin:0 0 1.2rem;color:var(--ink-secondary);">
+              Hierdie unieke oudiovisuele skatkamer bevat geskiedkundige artefakte soos Sarel Cilliers se broek, ’n oorspronklike afskrif van die Retief-Dingaan-traktaat, Piet Retief se waterfles en gebedsboeke, kleimakette wat Trektonele voorstel, tapisserie-kunswerke én die Moerdijk-saal oor die ontwerp, bou en 1949-inhuldiging van die Monument.
+            </p>
+            <div style="display:flex;flex-wrap:wrap;gap:0.65rem;">
+              <button type="button" class="btn btn-amber btn-sm locate-pin-btn" data-pin="63" data-i18n="locateVrijheidsreis">Wys Vrijheidsreis (#63) op Kaart →</button>
+              <button type="button" id="openRetiefModalBtn" class="btn btn-outline-dark btn-sm" data-i18n="viewRelicsBtn">Sien Artefakte</button>
+            </div>
+          </div>
+
+          <div class="photo-pair">
+            <img src="assets/images/artefacts/vrijheidsreis-1.jpg" alt="Vrijheidsreis-museumuitstalling binne die onderste vlak van die Voortrekkermonument" width="1280" height="999" loading="lazy">
+            <img src="assets/images/artefacts/retief-table.jpg" alt="Piet Retief se tafel, waterfles en gebedsboeke in die Vrijheidsreis-museum" width="1280" height="854" loading="lazy">
+          </div>
+        </div>
+
+        <!-- Delf Dieper — VTM Gids Promo -->
+        <div class="guide-callout">
+          <img src="assets/images/artefacts/vtm-gids.jpg" alt="Die amptelike Voortrekkermonument (VTM) Erfenisgids" width="1081" height="1081" loading="lazy">
+          <div>
+            <p class="hero-eyebrow" data-i18n="guideKicker">Delf Dieper • Beskikbaar in 8 Tale • R310</p>
+            <h3 style="font-family:var(--font-display);font-size:var(--text-xl);margin:0 0 0.65rem;color:var(--travertine-50);" data-i18n="guideTitle">Die Amptelike Voortrekkermonument (VTM)-gids</h3>
+            <p style="margin:0 0 1rem;color:var(--ink-on-dark-muted);" data-i18n="guideText">
+              Wil jy meer weet oor die geskiedenis van die honderde voorwerpe, besienswaardighede, artefakte en uitstallings in en rondom die Monument? Die VTM-gids bevat meer as ’n duisend pragfoto’s, interessante feite en QR-kodes om video’s en klankgrepe te beleef terwyl jy stap—beskikbaar in agt (8) tale by Ontvangs vir slegs R310 of bestel direk by Rebecca Letsoene.
+            </p>
+            <a href="mailto:rebeccaletsoene@kultuurtuiste.org.za?subject=VTM-gids%20Bestelling" class="btn btn-amber btn-sm" data-i18n="guideOrderBtn">Bestel by rebeccaletsoene@kultuurtuiste.org.za</a>
+          </div>
+        </div>
+
+        <!-- Interactive Heritage Timeline 1835–Today -->
+        <header class="section-header" style="margin-bottom:1.5rem;">
+          <p class="section-kicker" data-i18n="timelineKicker">Chronologie 1835–Vandag</p>
+          <h2 data-i18n="timelineTitle">Van die Groot Trek tot Nasionale Erfenisterrein</h2>
+        </header>
+        <div id="timelineTrack" class="timeline-track"></div>
+      </div>
+    </section>
+
+    <div class="chevron-divider" aria-hidden="true"></div>
+
+    <!-- SECTION 6: EMBEDDED GITHUB-HOSTED INTERACTIVE MAP (1–87) -->
+    <section id="terreinkaart" class="section section--dark">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-kicker" data-i18n="mapSecKicker">GitHub-Gehoste Interaktiewe Terreinkaart • Alle 87 Punte</p>
+          <h2 data-i18n="mapSecTitle">Verken die Hele Monumentterrein (1–87)</h2>
+          <p data-i18n="mapSecSubtitle">
+            Wissel tussen die skoongemaakte amptelike geïllustreerde terreinkaart, die skematiese vektorkaart en jou vier oorspronklike terreinbordfoto’s. Soek enige nommer (1–87), filter volgens kategorie, of volg een van ses geanimeerde wandelroetes.
+          </p>
+        </header>
+
+        <div class="map-embed-shell">
+          <div class="map-embed-bar">
+            <span style="font-size:0.86rem;font-weight:600;color:var(--amber-400);" data-i18n="mapBarLabel">Interaktiewe Kaart-enjin (map.html)</span>
+            <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
+              <a href="map.html" target="_blank" rel="noopener" class="btn btn-amber btn-sm" data-i18n="openMapFull">Open Volskerm-kaart ↗</a>
+              <button type="button" id="siteEmbedBtn" class="btn btn-outline-light btn-sm" data-i18n="embedSnippetBtn">&lt;/&gt; Insluitkode (GitHub)</button>
+              <a href="assets/images/map/terreinkaart-full.jpg" target="_blank" rel="noopener" class="btn btn-outline-light btn-sm" data-i18n="downloadFullPoster">↓ Laai Terreinkaart Af</a>
+            </div>
+          </div>
+          <iframe
+            id="vtmMapFrame"
+            class="map-embed-frame"
+            src="map.html?lang=af&amp;pin=62"
+            title="Voortrekkermonument Interaktiewe Terreinkaart (1–87)"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <div class="chevron-divider chevron-divider--dark" aria-hidden="true"></div>
+
+    <!-- SECTION 7: REST OF TERRAIN & HISTORICAL TREK-ROUTE GARDEN -->
+    <section id="terrein" class="section section--parchment">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-kicker" data-i18n="terrainKicker">Res van die Terrein • Buitelug &amp; Museums</p>
+          <h2 data-i18n="terrainTitle">Die Ontdekkingsreis Buite die Monument</h2>
+          <p data-i18n="terrainSubtitle">
+            Jou erfenisreis is beslis nie verby sodra jou toer deur die Monument self eindig nie. Klik “Wys op Kaart” op enige baken om sy presiese ligging direk op die interaktiewe terreinkaart oop te maak.
+          </p>
+        </header>
+
+        <div id="terrainCardsGrid" class="terrain-grid"></div>
+
+        <!-- Historiese Trekroetetuin Featured Interactive Section -->
+        <article class="trekroete-banner">
+          <div>
+            <p class="hero-eyebrow" data-i18n="trekKicker">Buitelug Speel-en-Leer Uitstalling • Punte #28–#35</p>
+            <h3 data-i18n="trekTitle">Die Historiese Trekroetetuin</h3>
+            <p style="color:var(--ink-on-dark-muted);margin:0 0 0.85rem;" data-i18n="trekP1">
+              Die Historiese Trekroetetuin beeld die verhaal van die Groot Trek op kleinskaal uit met riviere, bergpasse en replikas van monumente regoor Suid-Afrika—vergesel van borde met liriese gedigte oor die rol van die ossewaens, die Bybel, die kinders en die Gelofte.
+            </p>
+            <p style="color:var(--ink-on-dark-muted);margin:0 0 1rem;" data-i18n="trekP2">
+              Trek jou vellies aan en stap in die spore van vyf Voortrekkerleiers (Louis Tregardt, Hendrik Potgieter, Gerrit Maritz, Piet Retief en Piet Uys), vind jou weg kaalvoet oor die Drakensberg saam met Susanna Smit, besoek die Geloftekerk, staan stil waar Dirkie Uys sy gewonde pa by Italeni verdedig het, sien uMgungundlovu en trap in die spore van Shawu by die “plek van die olifante”.
+            </p>
+
+            <div class="trekroete-poems" role="group" aria-label="Trekroete-fokus">
+              <button type="button" class="locate-pin-btn" data-pin="28">#28 Trekroetetuin</button>
+              <button type="button" class="locate-pin-btn" data-pin="29">#29 Karel Landman</button>
+              <button type="button" class="locate-pin-btn" data-pin="30">#30 Kaalvoetvrou</button>
+              <button type="button" class="locate-pin-btn" data-pin="31">#31 Vegkop</button>
+              <button type="button" class="locate-pin-btn" data-pin="32">#32 Bloedrivier-laer</button>
+              <button type="button" class="locate-pin-btn" data-pin="33">#33 Zoeloehut</button>
+              <button type="button" class="locate-pin-btn" data-pin="34">#34 Trichardt-mosaïek</button>
+              <button type="button" class="locate-pin-btn" data-pin="35">#35 Shawu</button>
+            </div>
+
+            <a href="https://q2b.co.za/OnlineActivities/Index/1649?singleActivity=28397" target="_blank" rel="noopener" class="btn btn-amber" data-i18n="buyTicketFull">Koop vandag jou kaartjie</a>
+          </div>
+
+          <div class="photo-pair">
+            <img src="assets/images/terrain/trekroetetuin-2.jpg" alt="Historiese Trekroetetuin staproete en replikas" width="1280" height="721" loading="lazy">
+            <img src="assets/images/terrain/trekroetetuin-5.jpg" alt="Kleinskaal monumente en paadjies in die Trekroetetuin" width="1080" height="810" loading="lazy">
+            <img src="assets/images/terrain/zulu-hut.jpg" alt="Tradisionele Zoeloehut langs die Trekroetetuin" width="1280" height="853" loading="lazy">
+            <img src="assets/images/terrain/trekroetetuin-1.jpg" alt="Shawu-olifant en riviertoneel in die Trekroetetuin" width="1280" height="721" loading="lazy">
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>Voortrekkermonument</h2>
+          <p style="margin:0 0 0.6rem;" data-i18n="footerAddress">Eeufeeslaan, Groenkloof, Pretoria, 0027</p>
+          <p style="margin:0 0 0.6rem;">Tel: <a href="tel:0123266770">012 326 6770</a></p>
+          <p style="margin:0;">E-pos: <a href="mailto:besprekings@kultuurtuiste.org.za">besprekings@kultuurtuiste.org.za</a></p>
+        </div>
+
+        <div>
+          <h2 data-i18n="footerLinksTitle">Skakels &amp; Kaart</h2>
+          <ul style="list-style:none;padding:0;margin:0;display:grid;gap:0.4rem;">
+            <li><a href="map.html" data-i18n="openMapFull">Interaktiewe Terreinkaart (1–87)</a></li>
+            <li><a href="https://vtm.org.za/ontdek-jou-erfenis/" target="_blank" rel="noopener">vtm.org.za/ontdek-jou-erfenis</a></li>
+            <li><a href="https://bloedrivier.org.za/" target="_blank" rel="noopener" data-i18n="visitBloodRiver">Besoek Bloedrivier</a></li>
+            <li><a href="https://q2b.co.za/OnlineActivities/Index/1649?singleActivity=28397" target="_blank" rel="noopener" data-i18n="buyTicketFull">Koop Jou Kaartjie</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 data-i18n="footerCuratorsTitle">Kurators &amp; Gids</h2>
+          <p style="margin:0 0 0.5rem;font-size:0.86rem;">
+            <span data-i18n="footerFakLabel">FAK-VTM Kunsgalery: Marize Möller —</span>
+            <a href="mailto:marizemoller@kultuurtuiste.org.za">marizemoller@kultuurtuiste.org.za</a>
+          </p>
+          <p style="margin:0;font-size:0.86rem;">
+            <span data-i18n="footerGuideLabel">VTM-gids (R310): Rebecca Letsoene —</span>
+            <a href="mailto:rebeccaletsoene@kultuurtuiste.org.za">rebeccaletsoene@kultuurtuiste.org.za</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>VOORTREKKERMONUMENT • ONTDEK JOU ERFENIS &amp; INTERAKTIEWE TERREINKAART (1–87)</span>
+        <span data-i18n="footerHostNote">Gehuisves op GitHub Pages — vry van advertensies &amp; skoon vir insluiting</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Native Modal Dialog for Zoomed Photos & Deep History -->
+  <dialog id="siteLightbox" class="vtm-dialog" closedby="any" aria-labelledby="siteLightboxTitle">
+    <div class="dialog-head">
+      <h1 id="siteLightboxTitle">Detail-aansig</h1>
+      <form method="dialog">
+        <button type="submit" class="dialog-close-btn">Sluit ✕</button>
+      </form>
+    </div>
+    <div class="dialog-body">
+      <img id="siteLightboxImg" src="assets/images/monument/hero-monument.jpg" alt="Monument detail" width="1280" height="853">
+      <p id="siteLightboxMeta" style="font-size:0.82rem;font-weight:700;color:var(--terracotta-600);margin:0 0 0.45rem;"></p>
+      <p id="siteLightboxText" style="margin:0;color:var(--ink-secondary);"></p>
+    </div>
+  </dialog>
+
+  <!-- Native Modal Dialog for GitHub Embed Code -->
+  <dialog id="siteEmbedDialog" class="vtm-dialog" closedby="any" aria-labelledby="siteEmbedTitle">
+    <div class="dialog-head">
+      <h1 id="siteEmbedTitle" data-i18n="embedModalTitle">Sluit Terreinkaart via GitHub Pages in</h1>
+      <form method="dialog">
+        <button type="submit" class="dialog-close-btn">Sluit ✕</button>
+      </form>
+    </div>
+    <div class="dialog-body">
+      <p style="margin-top:0;" data-i18n="embedModalDesc">
+        Gebruik hierdie <code>&lt;iframe&gt;</code> op WordPress / Avada by <strong>vtm.org.za</strong> om die selfstandige interaktiewe kaart vanaf GitHub Pages te laai:
+      </p>
+      <pre id="siteEmbedCode" class="embed-pre" tabindex="0"><code>&lt;iframe
+  src="https://nageljakes.github.io/vtm/map.html?lang=af"
+  title="Voortrekkermonument Interaktiewe Terreinkaart (1–87)"
+  width="100%"
+  height="720"
+  style="border:0;border-radius:12px;"
+  loading="lazy"
+  allowfullscreen&gt;&lt;/iframe&gt;</code></pre>
+      <div style="display:flex;justify-content:flex-end;margin-top:0.85rem;">
+        <button type="button" id="siteCopyEmbedBtn" class="btn btn-amber btn-sm" data-i18n="copyCodeBtn">Kopieer Insluitkode</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

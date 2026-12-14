@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Voortrekkermonument">
+  <rect width="64" height="64" rx="12" fill="#171c16"/>
+  <path d="M12 52h40v4H12z" fill="#c8922a"/>
+  <path d="M18 52V28l4-4V16h20v8l4 4v24H18z" fill="#d8c39b"/>
+  <path d="M22 16h20v4H22z" fill="#c8922a"/>
+  <path d="M27 52V32a5 5 0 0 1 10 0v20h-4V33a1 1 0 0 0-2 0v19h-4z" fill="#171c16"/>
+  <path d="M29 22h6v4h-6z" fill="#e2ae48"/>
+  <circle cx="32" cy="10" r="3" fill="#e2ae48"/>
+</svg>

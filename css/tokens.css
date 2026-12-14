@@ -1,0 +1,152 @@
+:root {
+  /* Boskop Granite, Travertine, Belgian Amber & Cenotaph Terracotta Palette */
+  --granite-950: #171c16;
+  --granite-900: #21281f;
+  --granite-850: #262e23;
+  --granite-800: #2e382b;
+  --granite-700: #424e3e;
+
+  --travertine-50: #fcfaf6;
+  --travertine-100: #f6f1e7;
+  --travertine-200: #ece3d3;
+  --travertine-300: #d9ccb4;
+  --travertine-400: #bfa988;
+
+  --amber-400: #e2ae48;
+  --amber-500: #c8922a;
+  --amber-600: #9d6f18;
+  --amber-100: #fbf1da;
+
+  --terracotta-500: #a83f2f;
+  --terracotta-600: #8f3426;
+  --terracotta-100: #f7e6e3;
+
+  --olive-700: #3f5a32;
+  --olive-600: #5a7d47;
+  --olive-100: #ebf1e6;
+
+  --ink-primary: #1f241d;
+  --ink-secondary: #495045;
+  --ink-muted: #687063;
+  --ink-on-dark: #f6f1e7;
+  --ink-on-dark-muted: #c9c0ae;
+
+  /* Typography */
+  --font-display: 'Cinzel', Georgia, serif;
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+  /* Fluid Type Scale (max <= 2.5x min for WCAG 200% zoom) */
+  --text-xs: clamp(0.75rem, 0.72rem + 0.15vw, 0.84rem);
+  --text-sm: clamp(0.875rem, 0.84rem + 0.2vw, 0.96rem);
+  --text-base: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+  --text-lg: clamp(1.125rem, 1.05rem + 0.4vw, 1.35rem);
+  --text-xl: clamp(1.35rem, 1.2rem + 0.8vw, 1.85rem);
+  --text-2xl: clamp(1.75rem, 1.45rem + 1.5vw, 2.75rem);
+  --text-hero: clamp(2.15rem, 1.65rem + 2.4vw, 3.85rem);
+
+  /* Layout & Surfaces */
+  --container-max: 1340px;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --shadow-stone: 0 12px 32px -12px rgba(23, 28, 22, 0.22);
+  --shadow-elevated: 0 22px 48px -16px rgba(23, 28, 22, 0.34);
+
+  /* Subtle Great Zimbabwe Chevron Motif Border */
+  --chevron-pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='16' viewBox='0 0 48 16'%3E%3Cpath d='M0 14 L12 2 L24 14 L36 2 L48 14' fill='none' stroke='%23c8922a' stroke-width='2.2' stroke-opacity='0.55'/%3E%3C/svg%3E");
+  --stone-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: light;
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  overflow-x: clip;
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: 1.65;
+  color: var(--ink-primary);
+  background-color: var(--travertine-100);
+  background-image: var(--stone-grain);
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--amber-400);
+  outline-offset: 2px;
+}
+
+[inert],
+[inert] * {
+  opacity: 0.5;
+  cursor: default;
+  user-select: none;
+}
+
+/* Native Modal Scroll Containment (Modern Web Guidance) */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background: rgba(16, 20, 15, 0.78);
+  backdrop-filter: blur(6px);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
