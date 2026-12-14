@@ -1,179 +1,35 @@
 {
-  "assets/images/signboard/signboard-top-af.jpg": {
-    "w": 1024,
-    "h": 768
-  },
-  "assets/images/signboard/signboard-bottom-en.jpg": {
-    "w": 1024,
-    "h": 768
-  },
-  "assets/images/signboard/signboard-map-closeup.jpg": {
-    "w": 1024,
-    "h": 768
-  },
-  "assets/images/signboard/signboard-full-portrait.jpg": {
-    "w": 768,
-    "h": 1024
-  },
-  "assets/images/map/terreinkaart-full.jpg": {
-    "w": 1800,
-    "h": 2476
-  },
-  "assets/images/map/terreinkaart-clean.jpg": {
-    "w": 2200,
-    "h": 1657
-  },
-  "assets/images/monument/vtm-logo.png": {
-    "w": 50,
-    "h": 50
-  },
-  "assets/images/monument/hero-monument.jpg": {
-    "w": 1600,
-    "h": 1066
-  },
-  "assets/images/monument/architecture-aerial.jpg": {
-    "w": 1019,
-    "h": 630
-  },
-  "assets/images/monument/entrance-buffalo.jpg": {
-    "w": 1280,
-    "h": 960
-  },
-  "assets/images/monument/assegai-gate-staircase.jpg": {
-    "w": 1000,
-    "h": 663
-  },
-  "assets/images/monument/woman-and-children.jpg": {
-    "w": 1280,
-    "h": 1912
-  },
-  "assets/images/monument/corner-figure-pretorius.jpg": {
-    "w": 500,
-    "h": 770
-  },
-  "assets/images/monument/laager-wall.jpg": {
-    "w": 1280,
-    "h": 960
-  },
-  "assets/images/monument/ox-wagon-relief.jpg": {
-    "w": 1280,
-    "h": 853
-  },
-  "assets/images/monument/roof-arches.jpg": {
-    "w": 337,
-    "h": 599
-  },
-  "assets/images/monument/dome-interior.jpg": {
-    "w": 1280,
-    "h": 889
-  },
-  "assets/images/monument/dome-oculus-view.jpg": {
-    "w": 240,
-    "h": 320
-  },
-  "assets/images/monument/belgian-window.jpg": {
-    "w": 1280,
-    "h": 1920
-  },
-  "assets/images/monument/heldesaal.jpg": {
-    "w": 1068,
-    "h": 601
-  },
-  "assets/images/monument/senotaaf-hall.jpg": {
-    "w": 1280,
-    "h": 960
-  },
-  "assets/images/monument/senotaaf-crowd.jpg": {
-    "w": 1280,
-    "h": 853
-  },
-  "assets/images/monument/luikstraal-sunbeam.jpg": {
-    "w": 448,
-    "h": 336
-  },
-  "assets/images/monument/cenotaph-inscription.jpg": {
-    "w": 900,
-    "h": 600
-  },
-  "assets/images/monument/vow-stone.jpg": {
-    "w": 1280,
-    "h": 1707
-  },
-  "assets/images/monument/pretoria-staircase-view.jpg": {
-    "w": 1280,
-    "h": 860
-  },
-  "assets/images/monument/monument-1949-painting.jpg": {
-    "w": 1280,
-    "h": 1574
-  },
-  "assets/images/frieze/frieze-uittog-1-2.jpg": {
-    "w": 1280,
-    "h": 703
-  },
-  "assets/images/frieze/frieze-tregardt.jpg": {
-    "w": 1280,
-    "h": 1641
-  },
-  "assets/images/frieze/frieze-dingaan-retief-12.jpg": {
-    "w": 1280,
-    "h": 960
-  },
-  "assets/images/frieze/frieze-bloukrans-14.jpg": {
-    "w": 1280,
-    "h": 471
-  },
-  "assets/images/frieze/frieze-weenen.jpg": {
-    "w": 1280,
-    "h": 576
-  },
-  "assets/images/frieze/frieze-marble-01.jpg": {
-    "w": 1280,
-    "h": 762
-  },
-  "assets/images/frieze/frieze-marble-04.jpg": {
-    "w": 1280,
-    "h": 762
-  },
-  "assets/images/frieze/frieze-marble-06.jpg": {
-    "w": 1280,
-    "h": 762
-  },
-  "assets/images/frieze/frieze-sandrivier-27.jpg": {
-    "w": 1280,
-    "h": 962
-  },
-  "assets/images/artefacts/ossewaens.jpg": {
-    "w": 1000,
-    "h": 557
-  },
-  "assets/images/artefacts/grietjie-cannon.jpg": {
-    "w": 1280,
-    "h": 853
-  },
-  "assets/images/artefacts/voorwerpe.jpg": {
-    "w": 1280,
-    "h": 853
-  },
   "assets/images/artefacts/bloedrivier-tapisserie.jpg": {
     "w": 1280,
     "h": 494
   },
-  "assets/images/artefacts/oor-die-drakensberg.jpg": {
+  "assets/images/artefacts/cenotaph-flags.jpg": {
     "w": 1280,
-    "h": 327
+    "h": 853
+  },
+  "assets/images/artefacts/eternal-flame-hall.jpg": {
+    "w": 1280,
+    "h": 853
   },
   "assets/images/artefacts/fak-kunsgalery.jpg": {
     "w": 1280,
     "h": 853
   },
-  "assets/images/artefacts/vrijheidsreis-1.jpg": {
+  "assets/images/artefacts/grietjie-cannon.jpg": {
     "w": 1280,
-    "h": 999
+    "h": 853
   },
-  "assets/images/artefacts/vrijheidsreis-2.jpg": {
+  "assets/images/artefacts/laas-wa.jpg": {
     "w": 1280,
-    "h": 960
+    "h": 720
+  },
+  "assets/images/artefacts/oor-die-drakensberg.jpg": {
+    "w": 1280,
+    "h": 327
+  },
+  "assets/images/artefacts/ossewaens.jpg": {
+    "w": 1000,
+    "h": 557
   },
   "assets/images/artefacts/retief-table.jpg": {
     "w": 1280,
@@ -187,31 +43,555 @@
     "w": 1280,
     "h": 854
   },
+  "assets/images/artefacts/voorwerpe.jpg": {
+    "w": 1280,
+    "h": 853
+  },
+  "assets/images/artefacts/vrijheidsreis-1.jpg": {
+    "w": 1280,
+    "h": 999
+  },
+  "assets/images/artefacts/vrijheidsreis-2.jpg": {
+    "w": 1280,
+    "h": 960
+  },
   "assets/images/artefacts/vtm-gids.jpg": {
     "w": 1081,
     "h": 1081
   },
-  "assets/images/artefacts/eternal-flame-hall.jpg": {
+  "assets/images/frieze/panel-01.jpg": {
+    "w": 1280,
+    "h": 762
+  },
+  "assets/images/frieze/panel-02.jpg": {
+    "w": 486,
+    "h": 442
+  },
+  "assets/images/frieze/panel-03.jpg": {
+    "w": 510,
+    "h": 465
+  },
+  "assets/images/frieze/panel-04.jpg": {
+    "w": 650,
+    "h": 479
+  },
+  "assets/images/frieze/panel-05.jpg": {
+    "w": 1280,
+    "h": 762
+  },
+  "assets/images/frieze/panel-06.jpg": {
+    "w": 650,
+    "h": 504
+  },
+  "assets/images/frieze/panel-07.jpg": {
+    "w": 1280,
+    "h": 642
+  },
+  "assets/images/frieze/panel-08.jpg": {
+    "w": 1280,
+    "h": 762
+  },
+  "assets/images/frieze/panel-09.jpg": {
+    "w": 553,
+    "h": 505
+  },
+  "assets/images/frieze/panel-10.jpg": {
+    "w": 472,
+    "h": 431
+  },
+  "assets/images/frieze/panel-11.jpg": {
+    "w": 650,
+    "h": 305
+  },
+  "assets/images/frieze/panel-12.jpg": {
+    "w": 1280,
+    "h": 960
+  },
+  "assets/images/frieze/panel-13.jpg": {
+    "w": 650,
+    "h": 383
+  },
+  "assets/images/frieze/panel-14.jpg": {
+    "w": 1280,
+    "h": 576
+  },
+  "assets/images/frieze/panel-15.jpg": {
+    "w": 421,
+    "h": 452
+  },
+  "assets/images/frieze/panel-16.jpg": {
+    "w": 1280,
+    "h": 1312
+  },
+  "assets/images/frieze/panel-17.jpg": {
+    "w": 585,
+    "h": 534
+  },
+  "assets/images/frieze/panel-18.jpg": {
+    "w": 389,
+    "h": 364
+  },
+  "assets/images/frieze/panel-19.jpg": {
+    "w": 545,
+    "h": 533
+  },
+  "assets/images/frieze/panel-20.jpg": {
+    "w": 473,
+    "h": 461
+  },
+  "assets/images/frieze/panel-21.jpg": {
+    "w": 650,
+    "h": 333
+  },
+  "assets/images/frieze/panel-22.jpg": {
+    "w": 539,
+    "h": 526
+  },
+  "assets/images/frieze/panel-23.jpg": {
+    "w": 650,
+    "h": 362
+  },
+  "assets/images/frieze/panel-24.jpg": {
+    "w": 650,
+    "h": 596
+  },
+  "assets/images/frieze/panel-25.jpg": {
+    "w": 650,
+    "h": 592
+  },
+  "assets/images/frieze/panel-26.jpg": {
+    "w": 650,
+    "h": 310
+  },
+  "assets/images/frieze/panel-27.jpg": {
+    "w": 1280,
+    "h": 962
+  },
+  "assets/images/map-crops/landmark-12.jpg": {
+    "w": 960,
+    "h": 540
+  },
+  "assets/images/map-crops/landmark-17.jpg": {
+    "w": 960,
+    "h": 540
+  },
+  "assets/images/map-crops/landmark-2.jpg": {
+    "w": 960,
+    "h": 540
+  },
+  "assets/images/map-crops/landmark-24.jpg": {
+    "w": 960,
+    "h": 540
+  },
+  "assets/images/map-crops/landmark-25.jpg": {
+    "w": 960,
+    "h": 540
+  },
+  "assets/images/map-crops/landmark-45.jpg": {
+    "w": 960,
+    "h": 540
+  },
+  "assets/images/map-crops/landmark-53.jpg": {
+    "w": 960,
+    "h": 540
+  },
+  "assets/images/map-crops/landmark-55.jpg": {
+    "w": 960,
+    "h": 540
+  },
+  "assets/images/map-crops/landmark-65.jpg": {
+    "w": 960,
+    "h": 540
+  },
+  "assets/images/map-crops/landmark-72.jpg": {
+    "w": 960,
+    "h": 540
+  },
+  "assets/images/map-crops/landmark-77.jpg": {
+    "w": 960,
+    "h": 540
+  },
+  "assets/images/map-crops/landmark-79.jpg": {
+    "w": 960,
+    "h": 540
+  },
+  "assets/images/map-crops/landmark-8.jpg": {
+    "w": 960,
+    "h": 540
+  },
+  "assets/images/map-crops/landmark-87.jpg": {
+    "w": 960,
+    "h": 540
+  },
+  "assets/images/map/terreinkaart-clean.jpg": {
+    "w": 2200,
+    "h": 1657
+  },
+  "assets/images/map/terreinkaart-full.jpg": {
+    "w": 1800,
+    "h": 2476
+  },
+  "assets/images/monument/architecture-aerial.jpg": {
+    "w": 1280,
+    "h": 960
+  },
+  "assets/images/monument/assegai-gate-stairs.jpg": {
     "w": 1280,
     "h": 853
   },
-  "assets/images/artefacts/cenotaph-flags.jpg": {
+  "assets/images/monument/assegai-gate.jpg": {
+    "w": 650,
+    "h": 360
+  },
+  "assets/images/monument/belgian-window.jpg": {
+    "w": 1280,
+    "h": 1920
+  },
+  "assets/images/monument/black-wildebeest-reliefs.jpg": {
+    "w": 960,
+    "h": 300
+  },
+  "assets/images/monument/black-wildebeest.jpg": {
+    "w": 650,
+    "h": 393
+  },
+  "assets/images/monument/buffalo-keystone-closeup.jpg": {
+    "w": 1000,
+    "h": 666
+  },
+  "assets/images/monument/cenotaph-inscription.jpg": {
+    "w": 650,
+    "h": 374
+  },
+  "assets/images/monument/chevron-cornice.jpg": {
+    "w": 650,
+    "h": 409
+  },
+  "assets/images/monument/corner-figure-pretorius.jpg": {
+    "w": 500,
+    "h": 770
+  },
+  "assets/images/monument/dome-interior.jpg": {
+    "w": 1280,
+    "h": 889
+  },
+  "assets/images/monument/dome-oculus-view.jpg": {
+    "w": 240,
+    "h": 320
+  },
+  "assets/images/monument/entrance-buffalo.jpg": {
+    "w": 1280,
+    "h": 960
+  },
+  "assets/images/monument/heldesaal-oculus.jpg": {
+    "w": 1000,
+    "h": 663
+  },
+  "assets/images/monument/heldesaal.jpg": {
+    "w": 1068,
+    "h": 601
+  },
+  "assets/images/monument/hero-monument.jpg": {
     "w": 1280,
     "h": 853
+  },
+  "assets/images/monument/hoeksteen-1938.jpg": {
+    "w": 1000,
+    "h": 666
+  },
+  "assets/images/monument/kruger-statue-replica.jpg": {
+    "w": 649,
+    "h": 458
+  },
+  "assets/images/monument/laager-wall.jpg": {
+    "w": 1280,
+    "h": 960
+  },
+  "assets/images/monument/luikstraal-sunbeam.jpg": {
+    "w": 448,
+    "h": 336
+  },
+  "assets/images/monument/moerdijk-hall.jpg": {
+    "w": 795,
+    "h": 1125
+  },
+  "assets/images/monument/monument-1949-painting.jpg": {
+    "w": 1280,
+    "h": 1574
+  },
+  "assets/images/monument/monument-exterior-main.jpg": {
+    "w": 1280,
+    "h": 853
+  },
+  "assets/images/monument/ox-wagon-relief.jpg": {
+    "w": 1280,
+    "h": 853
+  },
+  "assets/images/monument/pretoria-staircase-view.jpg": {
+    "w": 1280,
+    "h": 860
+  },
+  "assets/images/monument/roof-arches.jpg": {
+    "w": 337,
+    "h": 599
+  },
+  "assets/images/monument/senotaaf-crowd.jpg": {
+    "w": 1280,
+    "h": 853
+  },
+  "assets/images/monument/senotaaf-hall.jpg": {
+    "w": 1280,
+    "h": 960
+  },
+  "assets/images/monument/vow-stone.jpg": {
+    "w": 1280,
+    "h": 1707
+  },
+  "assets/images/monument/vtm-logo.png": {
+    "w": 50,
+    "h": 50
+  },
+  "assets/images/monument/woman-and-children.jpg": {
+    "w": 1280,
+    "h": 1912
+  },
+  "assets/images/signboard/signboard-bottom-en.jpg": {
+    "w": 1024,
+    "h": 768
+  },
+  "assets/images/signboard/signboard-full-portrait.jpg": {
+    "w": 768,
+    "h": 1024
+  },
+  "assets/images/signboard/signboard-map-closeup.jpg": {
+    "w": 1024,
+    "h": 768
+  },
+  "assets/images/signboard/signboard-top-af.jpg": {
+    "w": 1024,
+    "h": 768
+  },
+  "assets/images/terrain/32-battalion-tree.jpg": {
+    "w": 1280,
+    "h": 941
+  },
+  "assets/images/terrain/afrikander-handelshuis.jpg": {
+    "w": 1080,
+    "h": 1080
+  },
+  "assets/images/terrain/amfiteater-dak.jpg": {
+    "w": 1280,
+    "h": 1030
+  },
+  "assets/images/terrain/amfiteater.jpg": {
+    "w": 1280,
+    "h": 854
+  },
+  "assets/images/terrain/argief.jpg": {
+    "w": 1280,
+    "h": 960
+  },
+  "assets/images/terrain/battle-group-alpha.jpg": {
+    "w": 1280,
+    "h": 886
+  },
+  "assets/images/terrain/biblioteek.jpg": {
+    "w": 1080,
+    "h": 1080
+  },
+  "assets/images/terrain/blinkvosperd-lapa.jpg": {
+    "w": 1280,
+    "h": 923
+  },
+  "assets/images/terrain/boerperd.jpg": {
+    "w": 1280,
+    "h": 960
+  },
+  "assets/images/terrain/braai-area.jpg": {
+    "w": 600,
+    "h": 400
+  },
+  "assets/images/terrain/chapel.jpg": {
+    "w": 1280,
+    "h": 853
+  },
+  "assets/images/terrain/communion-oxwagon.jpg": {
+    "w": 1280,
+    "h": 963
+  },
+  "assets/images/terrain/danie-theron.jpg": {
+    "w": 1280,
+    "h": 1707
+  },
+  "assets/images/terrain/de-kroonkamer.jpg": {
+    "w": 1280,
+    "h": 960
   },
   "assets/images/terrain/dorslandtrek.jpg": {
     "w": 1280,
     "h": 960
   },
-  "assets/images/terrain/saw-wall.jpg": {
+  "assets/images/terrain/erfenissentrum.jpg": {
     "w": 1280,
     "h": 960
+  },
+  "assets/images/terrain/fak-liedjietuin.jpg": {
+    "w": 1280,
+    "h": 755
+  },
+  "assets/images/terrain/fort-abo.jpg": {
+    "w": 1280,
+    "h": 833
+  },
+  "assets/images/terrain/fort-amphi.jpg": {
+    "w": 1280,
+    "h": 853
+  },
+  "assets/images/terrain/fort-schanskop-arcade.jpg": {
+    "w": 1280,
+    "h": 481
+  },
+  "assets/images/terrain/fort-schanskop.jpg": {
+    "w": 766,
+    "h": 484
+  },
+  "assets/images/terrain/geloofsprong.jpg": {
+    "w": 1280,
+    "h": 1280
   },
   "assets/images/terrain/getemde-vryheid.jpg": {
     "w": 1280,
     "h": 960
   },
+  "assets/images/terrain/grensplaas.jpg": {
+    "w": 1280,
+    "h": 853
+  },
+  "assets/images/terrain/jukskei.jpg": {
+    "w": 600,
+    "h": 400
+  },
+  "assets/images/terrain/kaalvoetvrou-replika.jpg": {
+    "w": 1080,
+    "h": 1080
+  },
+  "assets/images/terrain/kanon-susanna.jpg": {
+    "w": 1080,
+    "h": 1080
+  },
+  "assets/images/terrain/karel-landman-replika.jpg": {
+    "w": 709,
+    "h": 709
+  },
   "assets/images/terrain/klipstapel-1938.jpg": {
+    "w": 1280,
+    "h": 960
+  },
+  "assets/images/terrain/koedoe-statue.jpg": {
+    "w": 1280,
+    "h": 853
+  },
+  "assets/images/terrain/koevoet-wall.jpg": {
+    "w": 1280,
+    "h": 843
+  },
+  "assets/images/terrain/kruger-sterftekamer.jpg": {
+    "w": 1280,
+    "h": 854
+  },
+  "assets/images/terrain/lewende-laer.jpg": {
+    "w": 1280,
+    "h": 851
+  },
+  "assets/images/terrain/louw-wepener-bust.jpg": {
+    "w": 1280,
+    "h": 960
+  },
+  "assets/images/terrain/markplein.jpg": {
+    "w": 600,
+    "h": 400
+  },
+  "assets/images/terrain/maroela-media.jpg": {
+    "w": 600,
+    "h": 600
+  },
+  "assets/images/terrain/nic-grobler-statues.jpg": {
+    "w": 1080,
+    "h": 1080
+  },
+  "assets/images/terrain/nuwe-spore.jpg": {
+    "w": 963,
+    "h": 963
+  },
+  "assets/images/terrain/operation-savannah.jpg": {
+    "w": 1280,
+    "h": 960
+  },
+  "assets/images/terrain/outdoor-gym.jpg": {
+    "w": 1080,
+    "h": 1080
+  },
+  "assets/images/terrain/parking-access-map.jpg": {
+    "w": 1280,
+    "h": 854
+  },
+  "assets/images/terrain/pioneer-centre-hall.jpg": {
+    "w": 1280,
+    "h": 853
+  },
+  "assets/images/terrain/pionierswerf.jpg": {
+    "w": 1280,
+    "h": 853
+  },
+  "assets/images/terrain/pj-joubert-bust.jpg": {
+    "w": 1280,
+    "h": 960
+  },
+  "assets/images/terrain/sadf-garden.jpg": {
+    "w": 1280,
+    "h": 1690
+  },
+  "assets/images/terrain/saw-wall.jpg": {
+    "w": 1280,
+    "h": 960
+  },
+  "assets/images/terrain/schanskop-amfi-seats.jpg": {
+    "w": 1280,
+    "h": 842
+  },
+  "assets/images/terrain/school-on-wheels-coffee.jpg": {
+    "w": 1080,
+    "h": 1080
+  },
+  "assets/images/terrain/shawu-elephant.jpg": {
+    "w": 1280,
+    "h": 1279
+  },
+  "assets/images/terrain/skool-op-wiele.jpg": {
+    "w": 1280,
+    "h": 1920
+  },
+  "assets/images/terrain/stokkiesdraai-lapa.jpg": {
+    "w": 1280,
+    "h": 853
+  },
+  "assets/images/terrain/suikerbos-route.jpg": {
+    "w": 1080,
+    "h": 1080
+  },
+  "assets/images/terrain/tanganyika-monument.jpg": {
+    "w": 1280,
+    "h": 853
+  },
+  "assets/images/terrain/toekomsbou-teater.jpg": {
+    "w": 1080,
+    "h": 1080
+  },
+  "assets/images/terrain/transvaal-voortrekkers.jpg": {
+    "w": 1280,
+    "h": 721
+  },
+  "assets/images/terrain/transvaalkamer.jpg": {
     "w": 1280,
     "h": 960
   },
@@ -227,60 +607,32 @@
     "w": 1080,
     "h": 810
   },
-  "assets/images/terrain/zulu-hut.jpg": {
-    "w": 1280,
-    "h": 853
-  },
-  "assets/images/terrain/fort-schanskop.jpg": {
-    "w": 766,
-    "h": 484
-  },
-  "assets/images/terrain/fort-abo.jpg": {
-    "w": 1280,
-    "h": 833
-  },
-  "assets/images/terrain/fort-amphi.jpg": {
-    "w": 1280,
-    "h": 853
-  },
-  "assets/images/terrain/kruger-sterftekamer.jpg": {
-    "w": 1280,
-    "h": 854
-  },
-  "assets/images/terrain/lewende-laer.jpg": {
-    "w": 1280,
-    "h": 851
-  },
-  "assets/images/terrain/pionierswerf.jpg": {
-    "w": 1280,
-    "h": 853
-  },
-  "assets/images/terrain/transvaal-voortrekkers.jpg": {
-    "w": 1280,
-    "h": 721
-  },
-  "assets/images/terrain/toekomsbou-teater.jpg": {
-    "w": 1080,
-    "h": 1080
-  },
   "assets/images/terrain/troostuin.jpg": {
     "w": 1280,
     "h": 721
   },
-  "assets/images/terrain/chapel.jpg": {
+  "assets/images/terrain/uitspan-deli.jpg": {
+    "w": 1080,
+    "h": 1080
+  },
+  "assets/images/terrain/veglaer-wagons.jpg": {
     "w": 1280,
     "h": 853
   },
-  "assets/images/terrain/skool-op-wiele.jpg": {
+  "assets/images/terrain/viscount-memorial.jpg": {
     "w": 1280,
-    "h": 1920
+    "h": 1166
   },
-  "assets/images/terrain/koevoet-wall.jpg": {
+  "assets/images/terrain/voortrekkersaal.jpg": {
     "w": 1280,
-    "h": 843
+    "h": 633
   },
-  "assets/images/terrain/communion-oxwagon.jpg": {
+  "assets/images/terrain/voriemol.jpg": {
+    "w": 1080,
+    "h": 1080
+  },
+  "assets/images/terrain/zulu-hut.jpg": {
     "w": 1280,
-    "h": 963
+    "h": 853
   }
 }

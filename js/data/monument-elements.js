@@ -13,7 +13,8 @@ export const ARCHITECTURAL_ELEMENTS = [
     creatorAf: 'Ontwerp deur Gerard Moerdijk (1949)',
     creatorEn: 'Designed by Gerard Moerdijk (1949)',
     landmarkId: 59,
-    img: 'assets/images/monument/assegai-gate-staircase.jpg',
+    img: 'assets/images/monument/assegai-gate.jpg',
+    secondaryImg: 'assets/images/monument/assegai-gate-stairs.jpg',
     summaryAf: 'Besoekers klim die graniettrappe op en stap deur ’n swart smee-ysterhek waarvan elke vertikale staaf as ’n assegaai (spies) gevorm is—simbool van die gevare en weerstand wat die Voortrekkers oorwin het om binne die laer te staan.',
     summaryEn: 'Ascending the monumental north staircase, visitors pass through a black wrought-iron gate forged in the pattern of Zulu assegai spears—symbolising the formidable dangers faced before stepping inside the protective laager.',
     factsAf: [
@@ -98,7 +99,8 @@ export const ARCHITECTURAL_ELEMENTS = [
     creatorAf: 'Ontwerp deur Gerard Moerdijk & klipkappers (1940s)',
     creatorEn: 'Designed by Gerard Moerdijk & master stone carvers (1940s)',
     landmarkId: 62,
-    img: 'assets/images/monument/entrance-buffalo.jpg',
+    img: 'assets/images/monument/black-wildebeest.jpg',
+    secondaryImg: 'assets/images/monument/black-wildebeest-reliefs.jpg',
     summaryAf: 'Weerskante van die Voortrekkervrou-en-kinders-beeld is swartwildebeeste in die granietwange gebeiteld wat simbolies uitmekaar spat en wegvlug—simbool van die wildernisgevare wat wyk voor die volharding en gesinswaardes van die Voortrekkers.',
     summaryEn: 'Carved into the sweeping granite walls immediately left and right of Van Wouw’s mother-and-children bronze, black wildebeest bolt outward—symbolising the untamed perils of the interior retreating before pioneer resolve.',
     factsAf: [
@@ -152,7 +154,7 @@ export const ARCHITECTURAL_ELEMENTS = [
     creatorAf: 'Mev. J.C. Muller, Mev. K.F. Ackerman & Mev. J.C. Preller',
     creatorEn: 'Mrs J.C. Muller, Mrs K.F. Ackerman & Mrs J.C. Preller',
     landmarkId: 62,
-    img: 'assets/images/monument/vow-stone.jpg',
+    img: 'assets/images/monument/hoeksteen-1938.jpg',
     summaryAf: 'Op 16 Desember 1938—presies honderd jaar ná Bloedrivier—het meer as 100 000 mense die hoeksteenlegging hier bygewoon ná die Simboliese Ossewatrek uit Kaapstad. Onder die oostelike hoeksteen is afskrifte van die 1838-Gelofte, “Die Stem” en die Retief-Dingaan-traktaat verseël.',
     summaryEn: 'On 16 December 1938—the centenary of Blood River—over 100,000 attendees witnessed three female descendants of Voortrekker leaders lay this eastern foundation stone, sealing copies of the 1838 Vow, Die Stem, and the Retief–Dingane treaty beneath.',
     factsAf: [
@@ -180,7 +182,8 @@ export const ARCHITECTURAL_ELEMENTS = [
     creatorAf: 'Hennie Potgieter & Frikkie Kruger onder Moerdijk (1941)',
     creatorEn: 'Hennie Potgieter & Frikkie Kruger under Moerdijk (1941)',
     landmarkId: 62,
-    img: 'assets/images/monument/entrance-buffalo.jpg',
+    img: 'assets/images/monument/buffalo-keystone-closeup.jpg',
+    secondaryImg: 'assets/images/monument/entrance-buffalo.jpg',
     summaryAf: 'Direk bokant die hoë hoofingangsportaal kyk die swaar gebeitelde kop van ’n Afrika-buffel (Boskop-buffel) neer. Die buffel—een van Afrika se mees gedugte diere wanneer sy kudde bedreig word—simboliseer onverskrokke beskerming van huis en haard sonder vrees.',
     summaryEn: 'Mounted as the carved architectural keystone high above the northern entrance portal, an African Cape buffalo head looks outward—representing formidable defensive strength and unyielding protection of family and hearth.',
     factsAf: [
@@ -206,8 +209,8 @@ export const ARCHITECTURAL_ELEMENTS = [
     creatorAf: 'Argitek Gerard Moerdijk (1890–1958)',
     creatorEn: 'Architect Gerard Moerdijk (1890–1958)',
     landmarkId: 62,
-    img: 'assets/images/monument/roof-arches.jpg',
-    secondaryImg: 'assets/images/monument/hero-monument.jpg',
+    img: 'assets/images/monument/chevron-cornice.jpg',
+    secondaryImg: 'assets/images/monument/roof-arches.jpg',
     summaryAf: 'Gerard Moerdijk het die buitevorm ontwerp om soos Abraham se outydse dankaltaar oor die hele Pretoria uit te toring—’n gebou wat “duisend jaar sou staan”. Die kroonlys se kenmerkende sigsag-band (chevronmotief) is ontleen aan die bouvalle van Groot Zimbabwe en simboliseer lewende water, reiniging en vrugbaarheid.',
     summaryEn: 'Designed by Gerard Moerdijk to stand “a thousand years” like a monumental granite altar overlooking Pretoria. Encircling its upper Art-Deco crown runs a zigzag chevron band inspired by Great Zimbabwe, symbolising flowing water, renewal, and blessing.',
     factsAf: [
@@ -265,7 +268,7 @@ export const ARCHITECTURAL_ELEMENTS = [
     creatorEn: 'Frieze: Kirchhoff, Potgieter, Postma & Kruger; Romanelli (Florence)',
     landmarkId: 62,
     img: 'assets/images/monument/heldesaal.jpg',
-    secondaryImg: 'assets/images/monument/belgian-window.jpg',
+    secondaryImg: 'assets/images/monument/heldesaal-oculus.jpg',
     summaryAf: 'Die eerste groot vertrek wanneer jy die Monument se bronsvoordeur binnestap. Vier toringhoë geboë vensters van geel Belgiese glas baai die ruimte in ’n warm goue gloed. Teen die wande loop 27 Italiaanse Querceta-marmerfriespanele kloksgewys vir 92 meter—die langste aaneenlopende historiese marmerfries ter wêreld—om ’n marmervloer met wyer wordende konsentriese ringe.',
     summaryEn: 'Stepping inside the Monument opens into the soaring Hall of Heroes, bathed in golden light filtered through four monumental arched windows of yellow Belgian glass. Running 92 metres clockwise around the perimeter is the world’s longest continuous marble frieze in 27 panels above a concentric radiating marble floor.',
     factsAf: [
@@ -294,7 +297,7 @@ export const ARCHITECTURAL_ELEMENTS = [
     creatorEn: 'Gerard Moerdijk • Inscription from C.J. Langenhoven (“Die Stem”)',
     landmarkId: 62,
     img: 'assets/images/monument/senotaaf-hall.jpg',
-    secondaryImg: 'assets/images/monument/luikstraal-sunbeam.jpg',
+    secondaryImg: 'assets/images/monument/cenotaph-inscription.jpg',
     summaryAf: 'As jy by die simmetriese trappe weerskante van die Heldesaal afdaal, staan jy in die Senotaafsaal voor die rooi graniet-senotaaf (“’n leë graf” sonder gebeente) ter ere van Piet Retief, sy manskappe en alle gestorwe Voortrekkers. In die noordelike nis brand die 1938-Ewige Vlam ononderbroke sedert die Eeufees-fakkelloop, omring deur W.H. Coetzer se 15 tapisserieë, die Johanna van der Merwe-wa en die kanon Grietjie.',
     summaryEn: 'Descending either staircase from the Hall of Heroes reveals the solemn Cenotaph Hall, anchored by the red-granite Cenotaph inscribed “ONS VIR JOU, SUID-AFRIKA” under 32 radiating marble floor rays (completed by the 33rd living sunbeam every 16 December at noon). In the north niche burns the 1938 Eternal Flame surrounded by W.H. Coetzer’s tapestries and Grietjie the cannon.',
     factsAf: [
@@ -323,7 +326,7 @@ export const ARCHITECTURAL_ELEMENTS = [
     creatorEn: 'VTM / Heritage Foundation Curatorial Team (Opened 2022)',
     landmarkId: 63,
     img: 'assets/images/artefacts/vrijheidsreis-1.jpg',
-    secondaryImg: 'assets/images/artefacts/retief-table.jpg',
+    secondaryImg: 'assets/images/monument/moerdijk-hall.jpg',
     summaryAf: 'Die onderste verdieping van die Voortrekkermonument neem jonk en oud op ’n interaktiewe speel-en-leer-reis van die Groot Trek tot by republiekwording en die oprigting van die Monument self. Skatte sluit in Sarel Cilliers se broek, ’n oorspronklike afskrif van die Retief-Dingaan-traktaat, kleimakette en die gespecialiseerde Moerdijk-saal.',
     summaryEn: 'Occupying the Monument’s lower floor, the Vrijheidsreis Museum takes young and old on an interactive journey from 1835 to the 1961 Republic—housing Sarel Cilliers’ trousers, an original Retief–Dingane treaty copy, clay Trek dioramas, and the Moerdijk Hall on building the Monument.',
     factsAf: [
