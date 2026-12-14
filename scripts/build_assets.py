@@ -11,8 +11,7 @@ import json
 import os
 import urllib.request
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageOps
-import re
+from PIL import Image, ImageOps
 
 ROOT = Path(__file__).resolve().parent.parent
 IMG_DIR = ROOT / "assets" / "images"
@@ -109,6 +108,14 @@ REMOTE_IMAGES = {
     "terrain/tanganyika-monument.jpg": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Scale_Replica_Trek_Monument_Tanzania_VTM.jpg/1280px-Scale_Replica_Trek_Monument_Tanzania_VTM.jpg",
     "terrain/operation-savannah.jpg": "https://upload.wikimedia.org/wikipedia/commons/0/00/Ebodead.jpg",
     "terrain/sadf-garden.jpg": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Garden_of_Remembrance_VTM_01.jpg",
+    "terrain/trap-nuwe-spore-statue.jpg": "https://monument-sa.co.za/wp-content/uploads/2018/09/Voortrekkers1.jpg",
+    "terrain/fak-lapa.jpg": "https://fak.org.za/wp-content/uploads/2023/03/LT-7-e1680162726242.jpeg",
+    "terrain/fak-huis.jpg": "https://fak.org.za/wp-content/uploads/2023/03/Foto-108_FAK-kantoor-e1680162677893.jpg",
+    "terrain/schanskop-lapa.jpg": "https://vtm.org.za/wp-content/uploads/2021/09/LAPA.jpg",
+    "terrain/speelarea.jpg": "https://fak.org.za/wp-content/uploads/2023/03/LT-1-e1680162295601.jpeg",
+    "terrain/koeksisterbankie.jpg": "https://monument-sa.co.za/wp-content/uploads/2021/02/vm20.jpg",
+    "terrain/onbekende-soldaat.jpg": "https://monument-sa.co.za/wp-content/uploads/2018/09/OnbekendeSoldaat1.jpg",
+    "terrain/sa-infanterie.jpg": "https://monument-sa.co.za/wp-content/uploads/2018/09/SAInfanterie.jpg",
 }
 
 
@@ -296,52 +303,6 @@ def download_remote_images(manifest: dict):
             raise
 
 
-def generate_map_crops(manifest: dict):
-    crops_dir = IMG_DIR / "map-crops"
-    crops_dir.mkdir(parents=True, exist_ok=True)
-    clean_path = IMG_DIR / "map" / "terreinkaart-clean.jpg"
-    lm_path = ROOT / "js" / "data" / "landmarks.js"
-    if not clean_path.exists() or not lm_path.exists():
-        return
-    crop_ids = [2, 8, 12, 17, 24, 25, 45, 53, 55, 65, 72, 77, 79, 87]
-    missing = [lid for lid in crop_ids if not (crops_dir / f"landmark-{lid}.jpg").exists()]
-    if not missing:
-        for lid in crop_ids:
-            p = crops_dir / f"landmark-{lid}.jpg"
-            with Image.open(p) as im:
-                manifest[f"assets/images/map-crops/landmark-{lid}.jpg"] = {"w": im.width, "h": im.height}
-        return
-
-    lm_text = lm_path.read_text(encoding="utf-8")
-    coords = {
-        int(m.group(1)): (float(m.group(2)), float(m.group(3)))
-        for m in re.finditer(r"id:\s*(\d+),[\s\S]*?x:\s*([\d.]+),\s*y:\s*([\d.]+)", lm_text)
-    }
-    base_map = Image.open(clean_path).convert("RGBA")
-    mw, mh = base_map.size
-    crop_w, crop_h = 720, 405
-    for lid in crop_ids:
-        out_p = crops_dir / f"landmark-{lid}.jpg"
-        if out_p.exists():
-            with Image.open(out_p) as im:
-                manifest[f"assets/images/map-crops/landmark-{lid}.jpg"] = {"w": im.width, "h": im.height}
-            continue
-        vx, vy = coords[lid]
-        cx = int(round((vx / 1000.0) * mw))
-        cy = int(round((vy / 753.0) * mh))
-        left = max(0, min(mw - crop_w, cx - crop_w // 2))
-        top = max(0, min(mh - crop_h, cy - crop_h // 2))
-        cropped = base_map.crop((left, top, left + crop_w, top + crop_h)).copy()
-        lx, ly = cx - left, cy - top
-        overlay = Image.new("RGBA", cropped.size, (0, 0, 0, 0))
-        odraw = ImageDraw.Draw(overlay)
-        odraw.ellipse((lx - 32, ly - 32, lx + 32, ly + 32), fill=(214, 154, 45, 55), outline=(214, 154, 45, 220), width=4)
-        odraw.ellipse((lx - 20, ly - 20, lx + 20, ly + 20), outline=(255, 244, 214, 235), width=2)
-        combined = Image.alpha_composite(cropped, overlay).convert("RGB").resize((960, 540), Image.Resampling.LANCZOS)
-        combined.save(out_p, "JPEG", quality=88, optimize=True)
-        manifest[f"assets/images/map-crops/landmark-{lid}.jpg"] = {"w": 960, "h": 540}
-
-
 def scan_all_local_images(manifest: dict):
     for p in sorted(IMG_DIR.rglob("*")):
         if p.is_file() and p.suffix.lower() in {".jpg", ".jpeg", ".png"}:
@@ -356,7 +317,6 @@ def main():
     copy_signboards(manifest)
     build_official_maps(manifest)
     download_remote_images(manifest)
-    generate_map_crops(manifest)
     scan_all_local_images(manifest)
     sorted_manifest = dict(sorted(manifest.items()))
     (ROOT / "scripts" / "asset-manifest.json").write_text(json.dumps(sorted_manifest, indent=2) + "\n")

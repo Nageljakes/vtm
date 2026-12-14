@@ -167,62 +167,6 @@
     "w": 1280,
     "h": 962
   },
-  "assets/images/map-crops/landmark-12.jpg": {
-    "w": 960,
-    "h": 540
-  },
-  "assets/images/map-crops/landmark-17.jpg": {
-    "w": 960,
-    "h": 540
-  },
-  "assets/images/map-crops/landmark-2.jpg": {
-    "w": 960,
-    "h": 540
-  },
-  "assets/images/map-crops/landmark-24.jpg": {
-    "w": 960,
-    "h": 540
-  },
-  "assets/images/map-crops/landmark-25.jpg": {
-    "w": 960,
-    "h": 540
-  },
-  "assets/images/map-crops/landmark-45.jpg": {
-    "w": 960,
-    "h": 540
-  },
-  "assets/images/map-crops/landmark-53.jpg": {
-    "w": 960,
-    "h": 540
-  },
-  "assets/images/map-crops/landmark-55.jpg": {
-    "w": 960,
-    "h": 540
-  },
-  "assets/images/map-crops/landmark-65.jpg": {
-    "w": 960,
-    "h": 540
-  },
-  "assets/images/map-crops/landmark-72.jpg": {
-    "w": 960,
-    "h": 540
-  },
-  "assets/images/map-crops/landmark-77.jpg": {
-    "w": 960,
-    "h": 540
-  },
-  "assets/images/map-crops/landmark-79.jpg": {
-    "w": 960,
-    "h": 540
-  },
-  "assets/images/map-crops/landmark-8.jpg": {
-    "w": 960,
-    "h": 540
-  },
-  "assets/images/map-crops/landmark-87.jpg": {
-    "w": 960,
-    "h": 540
-  },
   "assets/images/map/terreinkaart-clean.jpg": {
     "w": 2200,
     "h": 1657
@@ -383,6 +327,10 @@
     "w": 1280,
     "h": 1030
   },
+  "assets/images/terrain/amfiteater-parkering.jpg": {
+    "w": 960,
+    "h": 533
+  },
   "assets/images/terrain/amfiteater.jpg": {
     "w": 1280,
     "h": 854
@@ -435,6 +383,14 @@
     "w": 1280,
     "h": 960
   },
+  "assets/images/terrain/fak-huis.jpg": {
+    "w": 1280,
+    "h": 719
+  },
+  "assets/images/terrain/fak-lapa.jpg": {
+    "w": 1152,
+    "h": 648
+  },
   "assets/images/terrain/fak-liedjietuin.jpg": {
     "w": 1280,
     "h": 755
@@ -455,6 +411,10 @@
     "w": 766,
     "h": 484
   },
+  "assets/images/terrain/gedigtetuin.jpg": {
+    "w": 945,
+    "h": 533
+  },
   "assets/images/terrain/geloofsprong.jpg": {
     "w": 1280,
     "h": 1280
@@ -466,6 +426,10 @@
   "assets/images/terrain/grensplaas.jpg": {
     "w": 1280,
     "h": 853
+  },
+  "assets/images/terrain/hoofhek-entrance-gate.jpg": {
+    "w": 1265,
+    "h": 712
   },
   "assets/images/terrain/jukskei.jpg": {
     "w": 600,
@@ -491,6 +455,10 @@
     "w": 1280,
     "h": 853
   },
+  "assets/images/terrain/koeksisterbankie.jpg": {
+    "w": 960,
+    "h": 960
+  },
   "assets/images/terrain/koevoet-wall.jpg": {
     "w": 1280,
     "h": 843
@@ -507,6 +475,10 @@
     "w": 1280,
     "h": 960
   },
+  "assets/images/terrain/main-parking-area.jpg": {
+    "w": 910,
+    "h": 448
+  },
   "assets/images/terrain/markplein.jpg": {
     "w": 600,
     "h": 400
@@ -519,9 +491,13 @@
     "w": 1080,
     "h": 1080
   },
-  "assets/images/terrain/nuwe-spore.jpg": {
-    "w": 963,
-    "h": 963
+  "assets/images/terrain/onbekende-soldaat.jpg": {
+    "w": 720,
+    "h": 960
+  },
+  "assets/images/terrain/ontvangs-reception.jpg": {
+    "w": 590,
+    "h": 498
   },
   "assets/images/terrain/operation-savannah.jpg": {
     "w": 1280,
@@ -531,9 +507,9 @@
     "w": 1080,
     "h": 1080
   },
-  "assets/images/terrain/parking-access-map.jpg": {
-    "w": 1280,
-    "h": 854
+  "assets/images/terrain/ovaal.jpg": {
+    "w": 900,
+    "h": 533
   },
   "assets/images/terrain/pioneer-centre-hall.jpg": {
     "w": 1280,
@@ -545,6 +521,14 @@
   },
   "assets/images/terrain/pj-joubert-bust.jpg": {
     "w": 1280,
+    "h": 960
+  },
+  "assets/images/terrain/protea-boekhuis-erfenis.jpg": {
+    "w": 889,
+    "h": 533
+  },
+  "assets/images/terrain/sa-infanterie.jpg": {
+    "w": 533,
     "h": 960
   },
   "assets/images/terrain/sadf-garden.jpg": {
@@ -559,9 +543,17 @@
     "w": 1280,
     "h": 842
   },
+  "assets/images/terrain/schanskop-lapa.jpg": {
+    "w": 1019,
+    "h": 630
+  },
   "assets/images/terrain/school-on-wheels-coffee.jpg": {
     "w": 1080,
     "h": 1080
+  },
+  "assets/images/terrain/sekuriteitskantoor.jpg": {
+    "w": 975,
+    "h": 533
   },
   "assets/images/terrain/shawu-elephant.jpg": {
     "w": 1280,
@@ -570,6 +562,10 @@
   "assets/images/terrain/skool-op-wiele.jpg": {
     "w": 1280,
     "h": 1920
+  },
+  "assets/images/terrain/speelarea.jpg": {
+    "w": 1152,
+    "h": 648
   },
   "assets/images/terrain/stokkiesdraai-lapa.jpg": {
     "w": 1280,
@@ -593,6 +589,10 @@
   },
   "assets/images/terrain/transvaalkamer.jpg": {
     "w": 1280,
+    "h": 960
+  },
+  "assets/images/terrain/trap-nuwe-spore-statue.jpg": {
+    "w": 720,
     "h": 960
   },
   "assets/images/terrain/trekroetetuin-1.jpg": {
